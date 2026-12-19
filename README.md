@@ -4,7 +4,7 @@ Code, result tables and a reproduction notebook for the report **"What Can Be Re
 Frequency-Domain Study of Image and Speech Decoding"** (ELEN E4810 Digital Signal Processing, Fall 2026, Columbia
 University; Weiyu Chen, Shuyang Lyu, Weiye Han).
 
-- [Report_Draft_v15.pdf](Report_Draft_v15.pdf): the report.
+- [ELEN4810_Final_Project_Report.pdf](ELEN4810_Final_Project_Report.pdf): the report.
 - [reproduce_report.ipynb](reproduce_report.ipynb): regenerates the report's results, tables and figures in order
   (Fig. 1–6, Tables 1–2 and the numbers in the text). It is committed with its outputs.
 

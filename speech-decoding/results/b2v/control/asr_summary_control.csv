@@ -1,0 +1,3 @@
+cond,n,median_wer_sentence,median_wer_pair,pooled_wer,median_per_sentence,median_wer_null,frac_sentences_perfect
+neural,240,0.3333333333333333,0.375,0.4098205854579792,0.375,1.0,0.1625
+stethoscope,240,1.0,1.1180555555555556,2.1274787535410766,1.125,1.0,0.0

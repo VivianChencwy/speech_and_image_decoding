@@ -1,0 +1,3 @@
+hb02_all_test_words_original-reconstruction-decodedword.wav: all 49 test words of the official split, in order; each = original (1 s) | 0.3 s | frame-wise reconstruction from ECoG (no word labels) | 0.3 s | decode-then-synthesise (the classifier's word, played from one of the participant's own training repetitions) | 0.8 s.
+hb02_correctly_decoded_words_original-decodedword.wav: ONLY the 8 test words the classifier got right (a selected subset): vase, gun, cow, glasses, airplane, leg, fork, pencil.
+blind_reconstruction/: the 49 frame-wise reconstructions in shuffled order; guess each from vocabulary_50_words.txt before opening ../blind_reconstruction_ANSWER_KEY.csv (chance = 1 in 50).

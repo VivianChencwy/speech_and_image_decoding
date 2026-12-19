@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speechdec"
+version = "1.0.0"
+description = "Decoding speech from brain recordings: ECoG, sEEG, MEG and intracortical arrays"
+readme = "README.md"
+requires-python = ">=3.9"
+# Dependencies are installed by scripts/setup_env.sh (PyTorch needs its own wheel index); see requirements.txt.
+
+[tool.setuptools.packages.find]
+include = ["speechdec*"]

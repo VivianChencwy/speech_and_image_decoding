@@ -1,0 +1,241 @@
+id,session,block,trial,sentence,n_bins,neural,stethoscope
+b00_t00,t15_day482,0,0,Are they right?,603,wav/neural/b00_t00.wav,wav/stethoscope/b00_t00.wav
+b00_t01,t15_day482,0,1,My family is not very hungry.,1220,wav/neural/b00_t01.wav,wav/stethoscope/b00_t01.wav
+b00_t02,t15_day482,0,2,My family is very hungry.,1057,wav/neural/b00_t02.wav,wav/stethoscope/b00_t02.wav
+b00_t03,t15_day482,0,3,Clean here.,493,wav/neural/b00_t03.wav,wav/stethoscope/b00_t03.wav
+b00_t04,t15_day482,0,4,Tell my family they are hungry.,1268,wav/neural/b00_t04.wav,wav/stethoscope/b00_t04.wav
+b00_t05,t15_day482,0,5,I like that.,627,wav/neural/b00_t05.wav,wav/stethoscope/b00_t05.wav
+b00_t06,t15_day482,0,6,Is it that?,638,wav/neural/b00_t06.wav,wav/stethoscope/b00_t06.wav
+b00_t07,t15_day482,0,7,I hope I am thirsty.,1056,wav/neural/b00_t07.wav,wav/stethoscope/b00_t07.wav
+b00_t08,t15_day482,0,8,Where is hope?,764,wav/neural/b00_t08.wav,wav/stethoscope/b00_t08.wav
+b00_t09,t15_day482,0,9,Like it please.,694,wav/neural/b00_t09.wav,wav/stethoscope/b00_t09.wav
+b00_t10,t15_day482,0,10,That is here.,675,wav/neural/b00_t10.wav,wav/stethoscope/b00_t10.wav
+b00_t11,t15_day482,0,11,Outside help.,514,wav/neural/b00_t11.wav,wav/stethoscope/b00_t11.wav
+b00_t12,t15_day482,0,12,Nurse is here.,585,wav/neural/b00_t12.wav,wav/stethoscope/b00_t12.wav
+b00_t13,t15_day482,0,13,You hope that.,643,wav/neural/b00_t13.wav,wav/stethoscope/b00_t13.wav
+b00_t14,t15_day482,0,14,Do you?,454,wav/neural/b00_t14.wav,wav/stethoscope/b00_t14.wav
+b00_t15,t15_day482,0,15,You hope they are okay.,993,wav/neural/b00_t15.wav,wav/stethoscope/b00_t15.wav
+b00_t16,t15_day482,0,16,My glasses are right here.,1095,wav/neural/b00_t16.wav,wav/stethoscope/b00_t16.wav
+b00_t17,t15_day482,0,17,You are outside.,737,wav/neural/b00_t17.wav,wav/stethoscope/b00_t17.wav
+b00_t18,t15_day482,0,18,Hope they feel okay.,843,wav/neural/b00_t18.wav,wav/stethoscope/b00_t18.wav
+b00_t19,t15_day482,0,19,How do they help?,824,wav/neural/b00_t19.wav,wav/stethoscope/b00_t19.wav
+b00_t20,t15_day482,0,20,Is my family very comfortable?,1435,wav/neural/b00_t20.wav,wav/stethoscope/b00_t20.wav
+b00_t21,t15_day482,0,21,You are not very thirsty.,1054,wav/neural/b00_t21.wav,wav/stethoscope/b00_t21.wav
+b00_t22,t15_day482,0,22,Tell my nurse goodbye.,1156,wav/neural/b00_t22.wav,wav/stethoscope/b00_t22.wav
+b00_t23,t15_day482,0,23,My music is here.,972,wav/neural/b00_t23.wav,wav/stethoscope/b00_t23.wav
+b01_t00,t15_day482,1,0,Music is here.,654,wav/neural/b01_t00.wav,wav/stethoscope/b01_t00.wav
+b01_t01,t15_day482,1,1,I do not do that.,1085,wav/neural/b01_t01.wav,wav/stethoscope/b01_t01.wav
+b01_t02,t15_day482,1,2,They feel hungry.,692,wav/neural/b01_t02.wav,wav/stethoscope/b01_t02.wav
+b01_t03,t15_day482,1,3,Where they are not.,889,wav/neural/b01_t03.wav,wav/stethoscope/b01_t03.wav
+b01_t04,t15_day482,1,4,I am not right.,858,wav/neural/b01_t04.wav,wav/stethoscope/b01_t04.wav
+b01_t05,t15_day482,1,5,I do it like that.,1187,wav/neural/b01_t05.wav,wav/stethoscope/b01_t05.wav
+b01_t06,t15_day482,1,6,Tell my family hello.,899,wav/neural/b01_t06.wav,wav/stethoscope/b01_t06.wav
+b01_t07,t15_day482,1,7,I hope I have nurse.,1121,wav/neural/b01_t07.wav,wav/stethoscope/b01_t07.wav
+b01_t08,t15_day482,1,8,Feel it?,470,wav/neural/b01_t08.wav,wav/stethoscope/b01_t08.wav
+b01_t09,t15_day482,1,9,It is going outside.,942,wav/neural/b01_t09.wav,wav/stethoscope/b01_t09.wav
+b01_t10,t15_day482,1,10,I am that bad.,858,wav/neural/b01_t10.wav,wav/stethoscope/b01_t10.wav
+b01_t11,t15_day482,1,11,Where are they going here?,1393,wav/neural/b01_t11.wav,wav/stethoscope/b01_t11.wav
+b01_t12,t15_day482,1,12,You need my glasses right here.,1272,wav/neural/b01_t12.wav,wav/stethoscope/b01_t12.wav
+b01_t13,t15_day482,1,13,I hope they need my faith.,1223,wav/neural/b01_t13.wav,wav/stethoscope/b01_t13.wav
+b01_t14,t15_day482,1,14,Clean that up.,615,wav/neural/b01_t14.wav,wav/stethoscope/b01_t14.wav
+b01_t15,t15_day482,1,15,You feel bad.,721,wav/neural/b01_t15.wav,wav/stethoscope/b01_t15.wav
+b01_t16,t15_day482,1,16,What do I have?,847,wav/neural/b01_t16.wav,wav/stethoscope/b01_t16.wav
+b01_t17,t15_day482,1,17,I like music.,732,wav/neural/b01_t17.wav,wav/stethoscope/b01_t17.wav
+b01_t18,t15_day482,1,18,You feel good.,663,wav/neural/b01_t18.wav,wav/stethoscope/b01_t18.wav
+b01_t19,t15_day482,1,19,Not very bad.,682,wav/neural/b01_t19.wav,wav/stethoscope/b01_t19.wav
+b01_t20,t15_day482,1,20,They tell you I am comfortable.,1285,wav/neural/b01_t20.wav,wav/stethoscope/b01_t20.wav
+b01_t21,t15_day482,1,21,"No, they are not going.",1022,wav/neural/b01_t21.wav,wav/stethoscope/b01_t21.wav
+b01_t22,t15_day482,1,22,"Yes, they have.",650,wav/neural/b01_t22.wav,wav/stethoscope/b01_t22.wav
+b01_t23,t15_day482,1,23,You clean my computer.,910,wav/neural/b01_t23.wav,wav/stethoscope/b01_t23.wav
+b02_t00,t15_day482,2,0,Do you like that?,793,wav/neural/b02_t00.wav,wav/stethoscope/b02_t00.wav
+b02_t01,t15_day482,2,1,You are right here.,679,wav/neural/b02_t01.wav,wav/stethoscope/b02_t01.wav
+b02_t02,t15_day482,2,2,Tell my family they are not comfortable.,1375,wav/neural/b02_t02.wav,wav/stethoscope/b02_t02.wav
+b02_t03,t15_day482,2,3,Where is that help?,758,wav/neural/b02_t03.wav,wav/stethoscope/b02_t03.wav
+b02_t04,t15_day482,2,4,My nurse is very good.,992,wav/neural/b02_t04.wav,wav/stethoscope/b02_t04.wav
+b02_t05,t15_day482,2,5,I need music.,693,wav/neural/b02_t05.wav,wav/stethoscope/b02_t05.wav
+b02_t06,t15_day482,2,6,What do you tell my nurse?,1203,wav/neural/b02_t06.wav,wav/stethoscope/b02_t06.wav
+b02_t07,t15_day482,2,7,Hope you feel.,620,wav/neural/b02_t07.wav,wav/stethoscope/b02_t07.wav
+b02_t08,t15_day482,2,8,Goodbye what?,516,wav/neural/b02_t08.wav,wav/stethoscope/b02_t08.wav
+b02_t09,t15_day482,2,9,What is okay?,646,wav/neural/b02_t09.wav,wav/stethoscope/b02_t09.wav
+b02_t10,t15_day482,2,10,Do i?,487,wav/neural/b02_t10.wav,wav/stethoscope/b02_t10.wav
+b02_t11,t15_day482,2,11,"Yes, I am tired.",847,wav/neural/b02_t11.wav,wav/stethoscope/b02_t11.wav
+b02_t12,t15_day482,2,12,It is that bad.,789,wav/neural/b02_t12.wav,wav/stethoscope/b02_t12.wav
+b02_t13,t15_day482,2,13,You are closer.,676,wav/neural/b02_t13.wav,wav/stethoscope/b02_t13.wav
+b02_t14,t15_day482,2,14,Are my glasses very good?,1026,wav/neural/b02_t14.wav,wav/stethoscope/b02_t14.wav
+b02_t15,t15_day482,2,15,Tell my family I am not comfortable.,1485,wav/neural/b02_t15.wav,wav/stethoscope/b02_t15.wav
+b02_t16,t15_day482,2,16,Is my family good?,941,wav/neural/b02_t16.wav,wav/stethoscope/b02_t16.wav
+b02_t17,t15_day482,2,17,Please have faith.,634,wav/neural/b02_t17.wav,wav/stethoscope/b02_t17.wav
+b02_t18,t15_day482,2,18,My family is not going outside.,1330,wav/neural/b02_t18.wav,wav/stethoscope/b02_t18.wav
+b02_t19,t15_day482,2,19,"No, I do not feel very comfortable.",1513,wav/neural/b02_t19.wav,wav/stethoscope/b02_t19.wav
+b02_t20,t15_day482,2,20,You hope it is goodbye.,1036,wav/neural/b02_t20.wav,wav/stethoscope/b02_t20.wav
+b02_t21,t15_day482,2,21,You need it here.,810,wav/neural/b02_t21.wav,wav/stethoscope/b02_t21.wav
+b02_t22,t15_day482,2,22,I like how comfortable my family is.,1504,wav/neural/b02_t22.wav,wav/stethoscope/b02_t22.wav
+b02_t23,t15_day482,2,23,Very good here.,722,wav/neural/b02_t23.wav,wav/stethoscope/b02_t23.wav
+b03_t00,t15_day482,3,0,Tell my nurse I do not feel hungry.,1596,wav/neural/b03_t00.wav,wav/stethoscope/b03_t00.wav
+b03_t01,t15_day482,3,1,Tell my family they are thirsty.,1299,wav/neural/b03_t01.wav,wav/stethoscope/b03_t01.wav
+b03_t02,t15_day482,3,2,My nurse is not good.,967,wav/neural/b03_t02.wav,wav/stethoscope/b03_t02.wav
+b03_t03,t15_day482,3,3,It is that good.,769,wav/neural/b03_t03.wav,wav/stethoscope/b03_t03.wav
+b03_t04,t15_day482,3,4,I like my nurse.,940,wav/neural/b03_t04.wav,wav/stethoscope/b03_t04.wav
+b03_t05,t15_day482,3,5,Do you have it coming?,1091,wav/neural/b03_t05.wav,wav/stethoscope/b03_t05.wav
+b03_t06,t15_day482,3,6,My nurse is not very tired.,1171,wav/neural/b03_t06.wav,wav/stethoscope/b03_t06.wav
+b03_t07,t15_day482,3,7,I need my nurse.,789,wav/neural/b03_t07.wav,wav/stethoscope/b03_t07.wav
+b03_t08,t15_day482,3,8,Please do.,452,wav/neural/b03_t08.wav,wav/stethoscope/b03_t08.wav
+b03_t09,t15_day482,3,9,I need my computer right here.,1280,wav/neural/b03_t09.wav,wav/stethoscope/b03_t09.wav
+b03_t10,t15_day482,3,10,I like how they tell it.,1166,wav/neural/b03_t10.wav,wav/stethoscope/b03_t10.wav
+b03_t11,t15_day482,3,11,"No, my nurse is not coming here.",1386,wav/neural/b03_t11.wav,wav/stethoscope/b03_t11.wav
+b03_t12,t15_day482,3,12,What is that like?,762,wav/neural/b03_t12.wav,wav/stethoscope/b03_t12.wav
+b03_t13,t15_day482,3,13,They do not like my family.,1195,wav/neural/b03_t13.wav,wav/stethoscope/b03_t13.wav
+b03_t14,t15_day482,3,14,My faith is good.,712,wav/neural/b03_t14.wav,wav/stethoscope/b03_t14.wav
+b03_t15,t15_day482,3,15,Going good.,474,wav/neural/b03_t15.wav,wav/stethoscope/b03_t15.wav
+b03_t16,t15_day482,3,16,How they do.,602,wav/neural/b03_t16.wav,wav/stethoscope/b03_t16.wav
+b03_t17,t15_day482,3,17,They are not clean.,755,wav/neural/b03_t17.wav,wav/stethoscope/b03_t17.wav
+b03_t18,t15_day482,3,18,I am not good.,733,wav/neural/b03_t18.wav,wav/stethoscope/b03_t18.wav
+b03_t19,t15_day482,3,19,My success is closer.,817,wav/neural/b03_t19.wav,wav/stethoscope/b03_t19.wav
+b03_t20,t15_day482,3,20,You do that.,622,wav/neural/b03_t20.wav,wav/stethoscope/b03_t20.wav
+b03_t21,t15_day482,3,21,How do you do what?,975,wav/neural/b03_t21.wav,wav/stethoscope/b03_t21.wav
+b03_t22,t15_day482,3,22,Have not.,479,wav/neural/b03_t22.wav,wav/stethoscope/b03_t22.wav
+b03_t23,t15_day482,3,23,That is not comfortable.,943,wav/neural/b03_t23.wav,wav/stethoscope/b03_t23.wav
+b04_t00,t15_day482,4,0,You are very tired.,894,wav/neural/b04_t00.wav,wav/stethoscope/b04_t00.wav
+b04_t01,t15_day482,4,1,"Yes, like that.",591,wav/neural/b04_t01.wav,wav/stethoscope/b04_t01.wav
+b04_t02,t15_day482,4,2,Where is my family going?,1076,wav/neural/b04_t02.wav,wav/stethoscope/b04_t02.wav
+b04_t03,t15_day482,4,3,Tell my family I am comfortable.,1360,wav/neural/b04_t03.wav,wav/stethoscope/b04_t03.wav
+b04_t04,t15_day482,4,4,My music is my hope.,1008,wav/neural/b04_t04.wav,wav/stethoscope/b04_t04.wav
+b04_t05,t15_day482,4,5,Where are they?,662,wav/neural/b04_t05.wav,wav/stethoscope/b04_t05.wav
+b04_t06,t15_day482,4,6,You are.,447,wav/neural/b04_t06.wav,wav/stethoscope/b04_t06.wav
+b04_t07,t15_day482,4,7,They do not have nurse.,976,wav/neural/b04_t07.wav,wav/stethoscope/b04_t07.wav
+b04_t08,t15_day482,4,8,They do here.,615,wav/neural/b04_t08.wav,wav/stethoscope/b04_t08.wav
+b04_t09,t15_day482,4,9,You are going.,609,wav/neural/b04_t09.wav,wav/stethoscope/b04_t09.wav
+b04_t10,t15_day482,4,10,I hope you do okay.,1021,wav/neural/b04_t10.wav,wav/stethoscope/b04_t10.wav
+b04_t11,t15_day482,4,11,Tell my family I do not feel thirsty.,1595,wav/neural/b04_t11.wav,wav/stethoscope/b04_t11.wav
+b04_t12,t15_day482,4,12,It is coming here.,854,wav/neural/b04_t12.wav,wav/stethoscope/b04_t12.wav
+b04_t13,t15_day482,4,13,"Yes, I am going here.",1045,wav/neural/b04_t13.wav,wav/stethoscope/b04_t13.wav
+b04_t14,t15_day482,4,14,They hope you have faith.,1120,wav/neural/b04_t14.wav,wav/stethoscope/b04_t14.wav
+b04_t15,t15_day482,4,15,How bad is it going?,1042,wav/neural/b04_t15.wav,wav/stethoscope/b04_t15.wav
+b04_t16,t15_day482,4,16,You are tired.,669,wav/neural/b04_t16.wav,wav/stethoscope/b04_t16.wav
+b04_t17,t15_day482,4,17,Hope they feel right.,798,wav/neural/b04_t17.wav,wav/stethoscope/b04_t17.wav
+b04_t18,t15_day482,4,18,Hope is coming.,643,wav/neural/b04_t18.wav,wav/stethoscope/b04_t18.wav
+b04_t19,t15_day482,4,19,How do you do it right here?,1309,wav/neural/b04_t19.wav,wav/stethoscope/b04_t19.wav
+b04_t20,t15_day482,4,20,Have faith.,465,wav/neural/b04_t20.wav,wav/stethoscope/b04_t20.wav
+b04_t21,t15_day482,4,21,I hope you have hope.,998,wav/neural/b04_t21.wav,wav/stethoscope/b04_t21.wav
+b04_t22,t15_day482,4,22,What is where?,673,wav/neural/b04_t22.wav,wav/stethoscope/b04_t22.wav
+b04_t23,t15_day482,4,23,How thirsty is my family?,1129,wav/neural/b04_t23.wav,wav/stethoscope/b04_t23.wav
+b05_t00,t15_day482,5,0,Do you have it here?,1037,wav/neural/b05_t00.wav,wav/stethoscope/b05_t00.wav
+b05_t01,t15_day482,5,1,"Yes, I am coming here.",1028,wav/neural/b05_t01.wav,wav/stethoscope/b05_t01.wav
+b05_t02,t15_day482,5,2,Very not good.,805,wav/neural/b05_t02.wav,wav/stethoscope/b05_t02.wav
+b05_t03,t15_day482,5,3,Please tell my family I need my computer.,1667,wav/neural/b05_t03.wav,wav/stethoscope/b05_t03.wav
+b05_t04,t15_day482,5,4,I have no music.,858,wav/neural/b05_t04.wav,wav/stethoscope/b05_t04.wav
+b05_t05,t15_day482,5,5,I clean up.,653,wav/neural/b05_t05.wav,wav/stethoscope/b05_t05.wav
+b05_t06,t15_day482,5,6,They hope I have my glasses.,1211,wav/neural/b05_t06.wav,wav/stethoscope/b05_t06.wav
+b05_t07,t15_day482,5,7,You need my faith.,879,wav/neural/b05_t07.wav,wav/stethoscope/b05_t07.wav
+b05_t08,t15_day482,5,8,I hope they feel good.,1099,wav/neural/b05_t08.wav,wav/stethoscope/b05_t08.wav
+b05_t09,t15_day482,5,9,I am very good.,850,wav/neural/b05_t09.wav,wav/stethoscope/b05_t09.wav
+b05_t10,t15_day482,5,10,Very good music.,682,wav/neural/b05_t10.wav,wav/stethoscope/b05_t10.wav
+b05_t11,t15_day482,5,11,I clean it.,624,wav/neural/b05_t11.wav,wav/stethoscope/b05_t11.wav
+b05_t12,t15_day482,5,12,"Yes, my nurse is coming here.",1208,wav/neural/b05_t12.wav,wav/stethoscope/b05_t12.wav
+b05_t13,t15_day482,5,13,What do they tell my family?,1220,wav/neural/b05_t13.wav,wav/stethoscope/b05_t13.wav
+b05_t14,t15_day482,5,14,Bring up.,426,wav/neural/b05_t14.wav,wav/stethoscope/b05_t14.wav
+b05_t15,t15_day482,5,15,Do you need help?,886,wav/neural/b05_t15.wav,wav/stethoscope/b05_t15.wav
+b05_t16,t15_day482,5,16,Coming here.,624,wav/neural/b05_t16.wav,wav/stethoscope/b05_t16.wav
+b05_t17,t15_day482,5,17,I hope you have.,739,wav/neural/b05_t17.wav,wav/stethoscope/b05_t17.wav
+b05_t18,t15_day482,5,18,What do you feel like?,1099,wav/neural/b05_t18.wav,wav/stethoscope/b05_t18.wav
+b05_t19,t15_day482,5,19,They need it coming up.,1012,wav/neural/b05_t19.wav,wav/stethoscope/b05_t19.wav
+b05_t20,t15_day482,5,20,I am not very thirsty.,1081,wav/neural/b05_t20.wav,wav/stethoscope/b05_t20.wav
+b05_t21,t15_day482,5,21,"Yes, they are coming.",874,wav/neural/b05_t21.wav,wav/stethoscope/b05_t21.wav
+b05_t22,t15_day482,5,22,You do not like my computer.,1217,wav/neural/b05_t22.wav,wav/stethoscope/b05_t22.wav
+b05_t23,t15_day482,5,23,Tell my nurse I am not hungry.,1355,wav/neural/b05_t23.wav,wav/stethoscope/b05_t23.wav
+b06_t00,t15_day482,6,0,They do not have family.,1027,wav/neural/b06_t00.wav,wav/stethoscope/b06_t00.wav
+b06_t01,t15_day482,6,1,You have faith.,669,wav/neural/b06_t01.wav,wav/stethoscope/b06_t01.wav
+b06_t02,t15_day482,6,2,They have not.,645,wav/neural/b06_t02.wav,wav/stethoscope/b06_t02.wav
+b06_t03,t15_day482,6,3,I hope they are not here.,1364,wav/neural/b06_t03.wav,wav/stethoscope/b06_t03.wav
+b06_t04,t15_day482,6,4,Faith is very good.,874,wav/neural/b06_t04.wav,wav/stethoscope/b06_t04.wav
+b06_t05,t15_day482,6,5,I hope they are hungry.,1029,wav/neural/b06_t05.wav,wav/stethoscope/b06_t05.wav
+b06_t06,t15_day482,6,6,You are not clean.,885,wav/neural/b06_t06.wav,wav/stethoscope/b06_t06.wav
+b06_t07,t15_day482,6,7,How do you like music?,1002,wav/neural/b06_t07.wav,wav/stethoscope/b06_t07.wav
+b06_t08,t15_day482,6,8,I have no need.,861,wav/neural/b06_t08.wav,wav/stethoscope/b06_t08.wav
+b06_t09,t15_day482,6,9,They hope I am going.,1053,wav/neural/b06_t09.wav,wav/stethoscope/b06_t09.wav
+b06_t10,t15_day482,6,10,How right.,461,wav/neural/b06_t10.wav,wav/stethoscope/b06_t10.wav
+b06_t11,t15_day482,6,11,They are right here.,839,wav/neural/b06_t11.wav,wav/stethoscope/b06_t11.wav
+b06_t12,t15_day482,6,12,They are clean.,680,wav/neural/b06_t12.wav,wav/stethoscope/b06_t12.wav
+b06_t13,t15_day482,6,13,Is my computer very bad?,1132,wav/neural/b06_t13.wav,wav/stethoscope/b06_t13.wav
+b06_t14,t15_day482,6,14,You hope my family is not here.,1483,wav/neural/b06_t14.wav,wav/stethoscope/b06_t14.wav
+b06_t15,t15_day482,6,15,How good is it?,817,wav/neural/b06_t15.wav,wav/stethoscope/b06_t15.wav
+b06_t16,t15_day482,6,16,I do not have music.,1024,wav/neural/b06_t16.wav,wav/stethoscope/b06_t16.wav
+b06_t17,t15_day482,6,17,Very right.,496,wav/neural/b06_t17.wav,wav/stethoscope/b06_t17.wav
+b06_t18,t15_day482,6,18,Where is help?,613,wav/neural/b06_t18.wav,wav/stethoscope/b06_t18.wav
+b06_t19,t15_day482,6,19,I hope they need music.,995,wav/neural/b06_t19.wav,wav/stethoscope/b06_t19.wav
+b06_t20,t15_day482,6,20,I hope you do not need music.,1269,wav/neural/b06_t20.wav,wav/stethoscope/b06_t20.wav
+b06_t21,t15_day482,6,21,Good faith.,453,wav/neural/b06_t21.wav,wav/stethoscope/b06_t21.wav
+b06_t22,t15_day482,6,22,My nurse is coming outside.,1193,wav/neural/b06_t22.wav,wav/stethoscope/b06_t22.wav
+b06_t23,t15_day482,6,23,They do not need music.,997,wav/neural/b06_t23.wav,wav/stethoscope/b06_t23.wav
+b07_t00,t15_day482,7,0,I tell you I feel comfortable.,1301,wav/neural/b07_t00.wav,wav/stethoscope/b07_t00.wav
+b07_t01,t15_day482,7,1,What is it you do here?,1225,wav/neural/b07_t01.wav,wav/stethoscope/b07_t01.wav
+b07_t02,t15_day482,7,2,They need that.,652,wav/neural/b07_t02.wav,wav/stethoscope/b07_t02.wav
+b07_t03,t15_day482,7,3,Do you like you?,878,wav/neural/b07_t03.wav,wav/stethoscope/b07_t03.wav
+b07_t04,t15_day482,7,4,Tell my family I do not feel hungry.,1654,wav/neural/b07_t04.wav,wav/stethoscope/b07_t04.wav
+b07_t05,t15_day482,7,5,You do help.,630,wav/neural/b07_t05.wav,wav/stethoscope/b07_t05.wav
+b07_t06,t15_day482,7,6,It is not good.,760,wav/neural/b07_t06.wav,wav/stethoscope/b07_t06.wav
+b07_t07,t15_day482,7,7,Hope it is okay.,825,wav/neural/b07_t07.wav,wav/stethoscope/b07_t07.wav
+b07_t08,t15_day482,7,8,They are not very tired.,1399,wav/neural/b07_t08.wav,wav/stethoscope/b07_t08.wav
+b07_t09,t15_day482,7,9,"Yes, I am.",605,wav/neural/b07_t09.wav,wav/stethoscope/b07_t09.wav
+b07_t10,t15_day482,7,10,Tell my nurse they are not thirsty.,1491,wav/neural/b07_t10.wav,wav/stethoscope/b07_t10.wav
+b07_t11,t15_day482,7,11,Do not.,440,wav/neural/b07_t11.wav,wav/stethoscope/b07_t11.wav
+b07_t12,t15_day482,7,12,Is my family coming closer?,1097,wav/neural/b07_t12.wav,wav/stethoscope/b07_t12.wav
+b07_t13,t15_day482,7,13,I feel like that.,818,wav/neural/b07_t13.wav,wav/stethoscope/b07_t13.wav
+b07_t14,t15_day482,7,14,I hope you are bad.,995,wav/neural/b07_t14.wav,wav/stethoscope/b07_t14.wav
+b07_t15,t15_day482,7,15,They like my family.,837,wav/neural/b07_t15.wav,wav/stethoscope/b07_t15.wav
+b07_t16,t15_day482,7,16,They have hope.,624,wav/neural/b07_t16.wav,wav/stethoscope/b07_t16.wav
+b07_t17,t15_day482,7,17,You are not like that.,1014,wav/neural/b07_t17.wav,wav/stethoscope/b07_t17.wav
+b07_t18,t15_day482,7,18,Are you good?,645,wav/neural/b07_t18.wav,wav/stethoscope/b07_t18.wav
+b07_t19,t15_day482,7,19,You do not have my success.,1262,wav/neural/b07_t19.wav,wav/stethoscope/b07_t19.wav
+b07_t20,t15_day482,7,20,Where am I going?,827,wav/neural/b07_t20.wav,wav/stethoscope/b07_t20.wav
+b07_t21,t15_day482,7,21,They are bad.,710,wav/neural/b07_t21.wav,wav/stethoscope/b07_t21.wav
+b07_t22,t15_day482,7,22,You have.,479,wav/neural/b07_t22.wav,wav/stethoscope/b07_t22.wav
+b07_t23,t15_day482,7,23,They do not have my computer.,1543,wav/neural/b07_t23.wav,wav/stethoscope/b07_t23.wav
+b08_t00,t15_day482,8,0,"Hello, is it yes?",824,wav/neural/b08_t00.wav,wav/stethoscope/b08_t00.wav
+b08_t01,t15_day482,8,1,You do not need my nurse.,1086,wav/neural/b08_t01.wav,wav/stethoscope/b08_t01.wav
+b08_t02,t15_day482,8,2,Is my nurse going?,770,wav/neural/b08_t02.wav,wav/stethoscope/b08_t02.wav
+b08_t03,t15_day482,8,3,How bad are my glasses?,1083,wav/neural/b08_t03.wav,wav/stethoscope/b08_t03.wav
+b08_t04,t15_day482,8,4,Tell my nurse I do not feel thirsty.,1526,wav/neural/b08_t04.wav,wav/stethoscope/b08_t04.wav
+b08_t05,t15_day482,8,5,"Help my family, clean please.",1027,wav/neural/b08_t05.wav,wav/stethoscope/b08_t05.wav
+b08_t06,t15_day482,8,6,"Yes, my nurse is hungry.",1084,wav/neural/b08_t06.wav,wav/stethoscope/b08_t06.wav
+b08_t07,t15_day482,8,7,Hope you are right.,812,wav/neural/b08_t07.wav,wav/stethoscope/b08_t07.wav
+b08_t08,t15_day482,8,8,How clean are my glasses?,1133,wav/neural/b08_t08.wav,wav/stethoscope/b08_t08.wav
+b08_t09,t15_day482,8,9,"No, I do not have my music.",1356,wav/neural/b08_t09.wav,wav/stethoscope/b08_t09.wav
+b08_t10,t15_day482,8,10,No help is coming.,910,wav/neural/b08_t10.wav,wav/stethoscope/b08_t10.wav
+b08_t11,t15_day482,8,11,"Hello, is help coming?",1028,wav/neural/b08_t11.wav,wav/stethoscope/b08_t11.wav
+b08_t12,t15_day482,8,12,You are not going.,775,wav/neural/b08_t12.wav,wav/stethoscope/b08_t12.wav
+b08_t13,t15_day482,8,13,My family is coming here.,1072,wav/neural/b08_t13.wav,wav/stethoscope/b08_t13.wav
+b08_t14,t15_day482,8,14,"That is very good, bring it.",1538,wav/neural/b08_t14.wav,wav/stethoscope/b08_t14.wav
+b08_t15,t15_day482,8,15,Tell my family you feel thirsty.,1305,wav/neural/b08_t15.wav,wav/stethoscope/b08_t15.wav
+b08_t16,t15_day482,8,16,They hope my nurse is closer.,1480,wav/neural/b08_t16.wav,wav/stethoscope/b08_t16.wav
+b08_t17,t15_day482,8,17,You hope I am closer.,1032,wav/neural/b08_t17.wav,wav/stethoscope/b08_t17.wav
+b08_t18,t15_day482,8,18,What is not hello?,988,wav/neural/b08_t18.wav,wav/stethoscope/b08_t18.wav
+b08_t19,t15_day482,8,19,They do not like my nurse.,1198,wav/neural/b08_t19.wav,wav/stethoscope/b08_t19.wav
+b08_t20,t15_day482,8,20,What are they not?,817,wav/neural/b08_t20.wav,wav/stethoscope/b08_t20.wav
+b08_t21,t15_day482,8,21,Are you going outside?,892,wav/neural/b08_t21.wav,wav/stethoscope/b08_t21.wav
+b08_t22,t15_day482,8,22,They like it clean.,828,wav/neural/b08_t22.wav,wav/stethoscope/b08_t22.wav
+b08_t23,t15_day482,8,23,"Hello, I like you closer.",1056,wav/neural/b08_t23.wav,wav/stethoscope/b08_t23.wav
+b09_t00,t15_day482,9,0,Here is my hope closer.,1283,wav/neural/b09_t00.wav,wav/stethoscope/b09_t00.wav
+b09_t01,t15_day482,9,1,That is comfortable.,726,wav/neural/b09_t01.wav,wav/stethoscope/b09_t01.wav
+b09_t02,t15_day482,9,2,I hope my nurse is thirsty.,1386,wav/neural/b09_t02.wav,wav/stethoscope/b09_t02.wav
+b09_t03,t15_day482,9,3,They hope you have my faith.,1103,wav/neural/b09_t03.wav,wav/stethoscope/b09_t03.wav
+b09_t04,t15_day482,9,4,I have you clean.,869,wav/neural/b09_t04.wav,wav/stethoscope/b09_t04.wav
+b09_t05,t15_day482,9,5,My family is not going.,1278,wav/neural/b09_t05.wav,wav/stethoscope/b09_t05.wav
+b09_t06,t15_day482,9,6,You hope they are coming.,1068,wav/neural/b09_t06.wav,wav/stethoscope/b09_t06.wav
+b09_t07,t15_day482,9,7,I do not like my computer.,1228,wav/neural/b09_t07.wav,wav/stethoscope/b09_t07.wav
+b09_t08,t15_day482,9,8,They are very bad.,745,wav/neural/b09_t08.wav,wav/stethoscope/b09_t08.wav
+b09_t09,t15_day482,9,9,My success is right here.,1037,wav/neural/b09_t09.wav,wav/stethoscope/b09_t09.wav
+b09_t10,t15_day482,9,10,"Hello, do I need help?",1055,wav/neural/b09_t10.wav,wav/stethoscope/b09_t10.wav
+b09_t11,t15_day482,9,11,How very right.,633,wav/neural/b09_t11.wav,wav/stethoscope/b09_t11.wav
+b09_t12,t15_day482,9,12,Feel like you need help?,971,wav/neural/b09_t12.wav,wav/stethoscope/b09_t12.wav
+b09_t13,t15_day482,9,13,They like going outside.,853,wav/neural/b09_t13.wav,wav/stethoscope/b09_t13.wav
+b09_t14,t15_day482,9,14,Hope they feel not comfortable.,1147,wav/neural/b09_t14.wav,wav/stethoscope/b09_t14.wav
+b09_t15,t15_day482,9,15,I hope they do not need my computer.,1545,wav/neural/b09_t15.wav,wav/stethoscope/b09_t15.wav
+b09_t16,t15_day482,9,16,What is my faith?,792,wav/neural/b09_t16.wav,wav/stethoscope/b09_t16.wav
+b09_t17,t15_day482,9,17,"Hello, here I am outside.",1302,wav/neural/b09_t17.wav,wav/stethoscope/b09_t17.wav
+b09_t18,t15_day482,9,18,I hope it is goodbye.,987,wav/neural/b09_t18.wav,wav/stethoscope/b09_t18.wav
+b09_t19,t15_day482,9,19,That is coming up.,881,wav/neural/b09_t19.wav,wav/stethoscope/b09_t19.wav
+b09_t20,t15_day482,9,20,They do not bring it here.,1143,wav/neural/b09_t20.wav,wav/stethoscope/b09_t20.wav
+b09_t21,t15_day482,9,21,"I need faith, bring it.",1179,wav/neural/b09_t21.wav,wav/stethoscope/b09_t21.wav
+b09_t22,t15_day482,9,22,Do you bring that?,820,wav/neural/b09_t22.wav,wav/stethoscope/b09_t22.wav
+b09_t23,t15_day482,9,23,I like my glasses like that.,1258,wav/neural/b09_t23.wav,wav/stethoscope/b09_t23.wav

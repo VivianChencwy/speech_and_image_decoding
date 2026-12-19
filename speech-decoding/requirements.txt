@@ -1,0 +1,27 @@
+# Tested versions (Python 3.11, Linux, CUDA 12.1). PyTorch is installed first from its own wheel index:
+#   pip install torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+# scripts/setup_env.sh does both steps.
+numpy==2.2.6
+scipy==1.16.3
+scikit-learn==1.7.2
+pandas==2.3.2
+h5py==3.14.0
+matplotlib==3.11.2
+soundfile==0.14.0
+transformers==4.46.3
+huggingface_hub==0.36.2
+torchmetrics==1.9.0
+# intelligibility metrics
+jiwer==4.0.0
+pystoi==0.4.1
+g2p-en==2.1.0
+nltk==3.10.4
+# dataset readers
+mne==1.13.2
+pynwb==4.2.0
+nilearn==0.14.1
+nibabel==5.5.0
+pnpl==0.2.0
+lightning==2.6.6
+# neural vocoder
+vocos==0.1.0

@@ -1,0 +1,26 @@
+Order per example: beep, then neural, then stethoscope
+
+1. [b00_t01] cue: my family is not very hungry
+   neural       Whisper: my family is not very hungry             WER 0.00
+   stethoscope  Whisper: mm mm mm mm mm mm mm mm                  WER 1.33
+2. [b08_t13] cue: my family is coming here
+   neural       Whisper: my family is coming here                 WER 0.00
+   stethoscope  Whisper: mmm mmm mmm mmm mmm                      WER 1.00
+3. [b02_t11] cue: yes i am tired
+   neural       Whisper: yes i am                                 WER 0.25
+   stethoscope  Whisper: mm mm mm mm                              WER 1.00
+4. [b03_t01] cue: tell my family they are thirsty
+   neural       Whisper: no my family they are cousin             WER 0.33
+   stethoscope  Whisper: um                                       WER 1.00
+5. [b06_t07] cue: how do you like music
+   neural       Whisper: i do you like me                         WER 0.40
+   stethoscope  Whisper: mm mm mm mm mm mm                        WER 1.20
+6. [b09_t08] cue: they are very bad
+   neural       Whisper: they are they that                       WER 0.50
+   stethoscope  Whisper: um                                       WER 1.00
+7. [b09_t22] cue: do you bring that
+   neural       Whisper: veeew you my my                          WER 0.75
+   stethoscope  Whisper: mmm mmm mmm mmm                          WER 1.00
+8. [b03_t04] cue: i like my nurse
+   neural       Whisper: i v v v v v v v v v v v v v v v v v v v v v v v v v v v v v v v WER 7.75
+   stethoscope  Whisper: mmm mmm mmm                              WER 1.00

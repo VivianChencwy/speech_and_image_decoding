@@ -1,0 +1,13 @@
+{
+ "outer_folds": 3, "inner_folds": 3, "split_seed": 20261209,
+ "pool": "Original 7841 training stimuli only. Both ROI conditions use identical shuffled folds.",
+ "groups": ["early","higher_matched_seed42","higher_matched_seed43","higher_matched_seed44"],
+ "pca": "Fold-local standardization and 256-component randomized PCA, 4 power iterations, seed 42.",
+ "alpha": "Shared across methods within a model. Select minimum pooled inner out-of-fold 16x16 coefficient SSE from the original DSP alpha grid, tie to larger alpha.",
+ "hard": "Inner OOF choice of 4, 8 or 16 minimizing pixel MSE; tie to smaller block. Zero omitted coefficients.",
+ "soft": "Minimize inner OOF SSE separately in DC, 1-3, 4-7, 8-15 around each fit's training mean with weights constrained to [0,1]. Outside 16x16 set to zero.",
+ "control": "Also select a mean-filled hard cutoff within 16x16, with zeros outside 16x16, to isolate continuous weighting from mean filling.",
+ "endpoint": "Mean unclipped pixel MSE. Pool each image once; average Higher subset losses within each image. Primary difference hard minus soft; positive favors shrinkage.",
+ "interval": "Pointwise paired image bootstrap, 2000 draws, conditional on fitted folds. Report each fold separately.",
+ "scope": "Secondary analysis motivated by phase-one results; no original validation/test images used in this experiment."
+}

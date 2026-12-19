@@ -1,0 +1,481 @@
+cond,id,session,block,trial,ref,hyp,wer,wer_null,per
+neural,b00_t00,t15_day482,0,0,are they right,hi v why,1.0,1.0,0.8571428571428571
+neural,b00_t01,t15_day482,0,1,my family is not very hungry,my family is not very hungry,0.0,1.2,0.0
+neural,b00_t02,t15_day482,0,2,my family is very hungry,why family is very family,0.4,1.6666666666666667,0.3
+neural,b00_t03,t15_day482,0,3,clean here,yay here,0.5,1.0,0.5714285714285714
+neural,b00_t04,t15_day482,0,4,tell my family they are hungry,tell my family v r o v,0.6666666666666666,1.75,0.3333333333333333
+neural,b00_t05,t15_day482,0,5,i like that,i quite that,0.3333333333333333,0.6666666666666666,0.42857142857142855
+neural,b00_t06,t15_day482,0,6,is it that,is if i,0.6666666666666666,0.8333333333333334,0.5714285714285714
+neural,b00_t07,t15_day482,0,7,i hope i am thirsty,i hope that i am ready,0.4,1.5,0.5833333333333334
+neural,b00_t08,t15_day482,0,8,where is hope,my is help,0.6666666666666666,1.0,0.625
+neural,b00_t09,t15_day482,0,9,like it please,yeah he yeah,1.0,1.0,1.0
+neural,b00_t10,t15_day482,0,10,that is here,may is here,0.3333333333333333,1.0,0.375
+neural,b00_t11,t15_day482,0,11,outside help,ow ow,1.0,1.0,1.0
+neural,b00_t12,t15_day482,0,12,nurse is here,night is here,0.3333333333333333,0.6666666666666666,0.25
+neural,b00_t13,t15_day482,0,13,you hope that,yeah oh bye,1.0,1.0,0.75
+neural,b00_t14,t15_day482,0,14,do you,eww eww,1.0,1.0,0.25
+neural,b00_t15,t15_day482,0,15,you hope they are okay,you hope they are of,0.2,1.25,0.25
+neural,b00_t16,t15_day482,0,16,my glasses are right here,my versus are not here,0.4,2.0,0.375
+neural,b00_t17,t15_day482,0,17,you are outside,you are have,0.3333333333333333,0.75,0.5555555555555556
+neural,b00_t18,t15_day482,0,18,hope they feel okay,how my feel,0.75,0.8,0.6363636363636364
+neural,b00_t19,t15_day482,0,19,how do they help,how do they help,0.0,1.0,0.0
+neural,b00_t20,t15_day482,0,20,is my family very comfortable,is my a very open,0.4,0.8,0.5833333333333334
+neural,b00_t21,t15_day482,0,21,you are not very thirsty,you are not very fast,0.2,1.25,0.1875
+neural,b00_t22,t15_day482,0,22,tell my nurse goodbye,kill my nurse do i,0.75,1.0,0.38461538461538464
+neural,b00_t23,t15_day482,0,23,my music is here,my music is here,0.0,0.8571428571428571,0.0
+neural,b01_t00,t15_day482,1,0,music is here,this is here,0.3333333333333333,1.0,0.45454545454545453
+neural,b01_t01,t15_day482,1,1,i do not do that,i do not do that,0.0,1.6666666666666667,0.0
+neural,b01_t02,t15_day482,1,2,they feel hungry,they you and,0.6666666666666666,0.6666666666666666,0.7272727272727273
+neural,b01_t03,t15_day482,1,3,where they are not,they are not,0.25,0.5,0.3
+neural,b01_t04,t15_day482,1,4,i am not right,i am not right,0.0,1.0,0.0
+neural,b01_t05,t15_day482,1,5,i do it like that,i is like,0.6,0.8,0.5454545454545454
+neural,b01_t06,t15_day482,1,6,tell my family hello,you my family i love you,1.0,1.25,0.5333333333333333
+neural,b01_t07,t15_day482,1,7,i hope i have nurse,i hope i have nurse,0.0,1.0,0.0
+neural,b01_t08,t15_day482,1,8,feel it,damn hey,1.0,1.0,1.0
+neural,b01_t09,t15_day482,1,9,it is going outside,this is mine okay,0.75,1.0,0.8461538461538461
+neural,b01_t10,t15_day482,1,10,i am that bad,i am the the,0.5,2.0,0.5555555555555556
+neural,b01_t11,t15_day482,1,11,where are they going here,where are they going where,0.2,1.0,0.14285714285714285
+neural,b01_t12,t15_day482,1,12,you need my glasses right here,you be my the the the,0.6666666666666666,2.0,0.6842105263157895
+neural,b01_t13,t15_day482,1,13,i hope they need my faith,i hope they need my faith,0.0,1.2,0.0
+neural,b01_t14,t15_day482,1,14,clean that up,rain black hot,1.0,1.0,1.0
+neural,b01_t15,t15_day482,1,15,you feel bad,you you you you you,1.3333333333333333,1.25,1.0
+neural,b01_t16,t15_day482,1,16,what do i have,that you i have,0.5,0.8,0.3333333333333333
+neural,b01_t17,t15_day482,1,17,i like music,i like the music,0.3333333333333333,2.0,0.2
+neural,b01_t18,t15_day482,1,18,you feel good,you you no,0.6666666666666666,1.0,0.75
+neural,b01_t19,t15_day482,1,19,not very bad,very very very,0.6666666666666666,1.0,0.8
+neural,b01_t20,t15_day482,1,20,they tell you i am comfortable,they tell you i have something,0.3333333333333333,0.8571428571428571,0.5
+neural,b01_t21,t15_day482,1,21,no they are not going,no they are not going,0.0,2.5,0.0
+neural,b01_t22,t15_day482,1,22,yes they have,yes they have,0.0,1.0,0.0
+neural,b01_t23,t15_day482,1,23,you clean my computer,you like i,0.75,1.0,0.6875
+neural,b02_t00,t15_day482,2,0,do you like that,do you love me,0.5,0.8333333333333334,0.5
+neural,b02_t01,t15_day482,2,1,you are right here,you are not dead,0.5,1.0,0.5
+neural,b02_t02,t15_day482,2,2,tell my family they are not comfortable,do my family be are not comfortable,0.2857142857142857,2.3333333333333335,0.17857142857142858
+neural,b02_t03,t15_day482,2,3,where is that help,is ow,0.75,1.0,0.8333333333333334
+neural,b02_t04,t15_day482,2,4,my nurse is very good,my nurse is fag good,0.2,0.875,0.2857142857142857
+neural,b02_t05,t15_day482,2,5,i need music,i the music,0.3333333333333333,1.0,0.3
+neural,b02_t06,t15_day482,2,6,what do you tell my nurse,what do you to my nurse,0.16666666666666666,1.5,0.13333333333333333
+neural,b02_t07,t15_day482,2,7,hope you feel,how you feel,0.3333333333333333,1.0,0.25
+neural,b02_t08,t15_day482,2,8,goodbye what,my right,1.0,1.0,0.75
+neural,b02_t09,t15_day482,2,9,what is okay,what is oh no,0.6666666666666666,1.3333333333333333,0.25
+neural,b02_t10,t15_day482,2,10,do i,meow arrgh,1.0,1.0,2.0
+neural,b02_t11,t15_day482,2,11,yes i am tired,yes i am,0.25,1.5,0.4
+neural,b02_t12,t15_day482,2,12,it is that bad,it is my my,0.5,0.8,0.6
+neural,b02_t13,t15_day482,2,13,you are closer,you are the,0.3333333333333333,1.0,0.5555555555555556
+neural,b02_t14,t15_day482,2,14,are my glasses very good,are my place very good,0.2,1.0,0.23529411764705882
+neural,b02_t15,t15_day482,2,15,tell my family i am not comfortable,you my family i am not country,0.2857142857142857,1.5,0.37037037037037035
+neural,b02_t16,t15_day482,2,16,is my family good,is my family the,0.25,1.3333333333333333,0.23076923076923078
+neural,b02_t17,t15_day482,2,17,please have faith,i have faith,0.3333333333333333,1.0,0.4
+neural,b02_t18,t15_day482,2,18,my family is not going outside,my family is not going outside,0.0,2.0,0.0
+neural,b02_t19,t15_day482,2,19,no i do not feel very comfortable,you i do not feel very cultural,0.2857142857142857,0.6666666666666666,0.28
+neural,b02_t20,t15_day482,2,20,you hope it is goodbye,you hope it is a man,0.4,1.5,0.35714285714285715
+neural,b02_t21,t15_day482,2,21,you need it here,you i is here,0.5,1.3333333333333333,0.4
+neural,b02_t22,t15_day482,2,22,i like how comfortable my family is,i like how country my family is,0.14285714285714285,3.5,0.2692307692307692
+neural,b02_t23,t15_day482,2,23,very good here,i'm here,0.6666666666666666,1.0,0.7
+neural,b03_t00,t15_day482,3,0,tell my nurse i do not feel hungry,tell my nurse i do not feel bounty,0.125,2.0,0.21739130434782608
+neural,b03_t01,t15_day482,3,1,tell my family they are thirsty,no my family they are cousin,0.3333333333333333,1.0,0.4
+neural,b03_t02,t15_day482,3,2,my nurse is not good,my nurse is that the,0.4,1.0,0.38461538461538464
+neural,b03_t03,t15_day482,3,3,it is that good,it is why you,0.5,1.0,0.6
+neural,b03_t04,t15_day482,3,4,i like my nurse,i v v v v v v v v v v v v v v v v v v v v v v v v v v v v v v v,7.75,4.0,6.888888888888889
+neural,b03_t05,t15_day482,3,5,do you have it coming,till you have it coming,0.2,1.0,0.21428571428571427
+neural,b03_t06,t15_day482,3,6,my nurse is not very tired,my verse is not very hard,0.3333333333333333,1.0,0.2222222222222222
+neural,b03_t07,t15_day482,3,7,i need my nurse,i need my nurse,0.0,1.0,0.0
+neural,b03_t08,t15_day482,3,8,please do,my due,1.0,0.8,0.6666666666666666
+neural,b03_t09,t15_day482,3,9,i need my computer right here,i,0.8333333333333334,0.8571428571428571,0.95
+neural,b03_t10,t15_day482,3,10,i like how they tell it,i like how they to it,0.16666666666666666,1.5,0.15384615384615385
+neural,b03_t11,t15_day482,3,11,no my nurse is not coming here,you my nurse is not coming here,0.14285714285714285,1.25,0.1
+neural,b03_t12,t15_day482,3,12,what is that like,what is that like,0.0,1.0,0.0
+neural,b03_t13,t15_day482,3,13,they do not like my family,you do not like my fae,0.3333333333333333,1.2,0.3888888888888889
+neural,b03_t14,t15_day482,3,14,my faith is good,v v is good,0.5,0.8333333333333334,0.5
+neural,b03_t15,t15_day482,3,15,going good,how are you,1.5,0.8333333333333334,1.0
+neural,b03_t16,t15_day482,3,16,how they do,how they do,0.0,1.0,0.0
+neural,b03_t17,t15_day482,3,17,they are not clean,they are not clean,0.0,1.0,0.0
+neural,b03_t18,t15_day482,3,18,i am not good,i am not good,0.0,0.75,0.0
+neural,b03_t19,t15_day482,3,19,my success is closer,my furface is hoggy,0.5,1.0,0.6666666666666666
+neural,b03_t20,t15_day482,3,20,you do that,you do not,0.3333333333333333,0.75,0.2857142857142857
+neural,b03_t21,t15_day482,3,21,how do you do what,i do you do i,0.4,1.0,0.45454545454545453
+neural,b03_t22,t15_day482,3,22,have not,i i,1.0,1.0,1.0
+neural,b03_t23,t15_day482,3,23,that is not comfortable,that is not confirmed,0.25,1.0,0.3333333333333333
+neural,b04_t00,t15_day482,4,0,you are very tired,you are very very,0.25,1.0,0.3333333333333333
+neural,b04_t01,t15_day482,4,1,yes like that,this like that,0.3333333333333333,1.0,0.2222222222222222
+neural,b04_t02,t15_day482,4,2,where is my family going,yay it is my fine coin,0.8,1.0,0.7647058823529411
+neural,b04_t03,t15_day482,4,3,tell my family i am comfortable,give me value i am the tutor,0.8333333333333334,1.1666666666666667,0.7083333333333334
+neural,b04_t04,t15_day482,4,4,my music is my hope,my is my house,0.4,1.0,0.5333333333333333
+neural,b04_t05,t15_day482,4,5,where are they,y r v,1.0,1.0,0.5714285714285714
+neural,b04_t06,t15_day482,4,6,you are,you are,0.0,0.6,0.0
+neural,b04_t07,t15_day482,4,7,they do not have nurse,they do not have nurse,0.0,0.6666666666666666,0.0
+neural,b04_t08,t15_day482,4,8,they do here,they do hear,0.3333333333333333,0.75,0.0
+neural,b04_t09,t15_day482,4,9,you are going,you are going,0.0,1.0,0.0
+neural,b04_t10,t15_day482,4,10,i hope you do okay,i help you do my,0.4,1.0,0.45454545454545453
+neural,b04_t11,t15_day482,4,11,tell my family i do not feel thirsty,to my family i do not feel those,0.25,2.6666666666666665,0.28
+neural,b04_t12,t15_day482,4,12,it is coming here,he is coming here,0.25,1.0,0.16666666666666666
+neural,b04_t13,t15_day482,4,13,yes i am going here,yes i am one here,0.2,1.25,0.3076923076923077
+neural,b04_t14,t15_day482,4,14,they hope you have faith,the i hope you have faith,0.4,1.2,0.15384615384615385
+neural,b04_t15,t15_day482,4,15,how bad is it going,how is it going,0.2,1.0,0.23076923076923078
+neural,b04_t16,t15_day482,4,16,you are tired,you are i,0.3333333333333333,1.0,0.375
+neural,b04_t17,t15_day482,4,17,hope they feel right,how they feel right,0.25,1.0,0.18181818181818182
+neural,b04_t18,t15_day482,4,18,hope is coming,help is coming,0.3333333333333333,0.8,0.2
+neural,b04_t19,t15_day482,4,19,how do you do it right here,how i do you do it right here,0.14285714285714285,2.0,0.0625
+neural,b04_t20,t15_day482,4,20,have faith,have faith,0.0,1.0,0.0
+neural,b04_t21,t15_day482,4,21,i hope you have hope,i hope you have hope,0.0,0.8,0.0
+neural,b04_t22,t15_day482,4,22,what is where,what is you,0.3333333333333333,1.0,0.375
+neural,b04_t23,t15_day482,4,23,how thirsty is my family,how is my,0.4,0.8333333333333334,0.6470588235294118
+neural,b05_t00,t15_day482,5,0,do you have it here,do you have air,0.4,1.3333333333333333,0.3333333333333333
+neural,b05_t01,t15_day482,5,1,yes i am coming here,yes i am coming here,0.0,1.0,0.0
+neural,b05_t02,t15_day482,5,2,very not good,very very not good,0.3333333333333333,1.0,0.4
+neural,b05_t03,t15_day482,5,3,please tell my family i need my computer,please tell my family i need my community,0.125,4.0,0.13793103448275862
+neural,b05_t04,t15_day482,5,4,i have no music,i as you and,0.75,1.0,0.6666666666666666
+neural,b05_t05,t15_day482,5,5,i clean up,i am hulk,0.6666666666666666,0.6666666666666666,0.8571428571428571
+neural,b05_t06,t15_day482,5,6,they hope i have my glasses,they help i have my fist,0.3333333333333333,2.0,0.4117647058823529
+neural,b05_t07,t15_day482,5,7,you need my faith,you leave my faith,0.25,1.0,0.2
+neural,b05_t08,t15_day482,5,8,i hope they feel good,i hope they are good,0.2,1.6666666666666667,0.25
+neural,b05_t09,t15_day482,5,9,i am very good,i have very good,0.25,1.3333333333333333,0.2
+neural,b05_t10,t15_day482,5,10,very good music,very mult pursy,0.6666666666666666,1.0,0.6923076923076923
+neural,b05_t11,t15_day482,5,11,i clean it,i i,0.6666666666666666,1.0,0.8571428571428571
+neural,b05_t12,t15_day482,5,12,yes my nurse is coming here,yes my nurse is coming here,0.0,1.0,0.0
+neural,b05_t13,t15_day482,5,13,what do they tell my family,that do they tell my family,0.16666666666666666,2.0,0.1111111111111111
+neural,b05_t14,t15_day482,5,14,bring up,mmmmm ow,1.0,1.0,1.0
+neural,b05_t15,t15_day482,5,15,do you need help,do you not have,0.5,1.0,0.45454545454545453
+neural,b05_t16,t15_day482,5,16,coming here,i i,1.0,1.0,1.0
+neural,b05_t17,t15_day482,5,17,i hope you have,i hope you have,0.0,1.3333333333333333,0.0
+neural,b05_t18,t15_day482,5,18,what do you feel like,what do you help my,0.4,1.25,0.38461538461538464
+neural,b05_t19,t15_day482,5,19,they need it coming up,v g is coming have,0.8,1.25,0.5714285714285714
+neural,b05_t20,t15_day482,5,20,i am not very thirsty,i am not very concerned,0.2,0.8,0.4
+neural,b05_t21,t15_day482,5,21,yes they are coming,yes they are fine,0.25,1.0,0.4166666666666667
+neural,b05_t22,t15_day482,5,22,you do not like my computer,you do not like my computer,0.0,1.5,0.0
+neural,b05_t23,t15_day482,5,23,tell my nurse i am not hungry,tell my nurse i am not heavy,0.14285714285714285,1.5,0.2
+neural,b06_t00,t15_day482,6,0,they do not have family,they do not have family,0.0,1.6666666666666667,0.0
+neural,b06_t01,t15_day482,6,1,you have faith,you have this,0.3333333333333333,1.0,0.375
+neural,b06_t02,t15_day482,6,2,they have not,they have not,0.0,0.6666666666666666,0.0
+neural,b06_t03,t15_day482,6,3,i hope they are not here,i i h ho they are not here,0.5,1.25,0.2857142857142857
+neural,b06_t04,t15_day482,6,4,faith is very good,this is very good,0.25,1.0,0.25
+neural,b06_t05,t15_day482,6,5,i hope they are hungry,i hope they are of me,0.4,1.0,0.2857142857142857
+neural,b06_t06,t15_day482,6,6,you are not clean,you are that clean,0.25,1.0,0.18181818181818182
+neural,b06_t07,t15_day482,6,7,how do you like music,i do you like me,0.4,0.8,0.4666666666666667
+neural,b06_t08,t15_day482,6,8,i have no need,i have you me,0.5,2.0,0.4444444444444444
+neural,b06_t09,t15_day482,6,9,they hope i am going,they hope i have gone,0.4,1.25,0.4166666666666667
+neural,b06_t10,t15_day482,6,10,how right,i that,1.0,0.5,0.8
+neural,b06_t11,t15_day482,6,11,they are right here,they are right here,0.0,0.6,0.0
+neural,b06_t12,t15_day482,6,12,they are clean,yay arrgh,1.0,1.0,0.625
+neural,b06_t13,t15_day482,6,13,is my computer very bad,is my very mad,0.4,1.0,0.47368421052631576
+neural,b06_t14,t15_day482,6,14,you hope my family is not here,you hope my thing is not here,0.14285714285714285,2.3333333333333335,0.2857142857142857
+neural,b06_t15,t15_day482,6,15,how good is it,hi v is it,0.5,1.3333333333333333,0.4444444444444444
+neural,b06_t16,t15_day482,6,16,i do not have music,i do not have me say,0.4,1.0,0.3333333333333333
+neural,b06_t17,t15_day482,6,17,very right,very like,0.5,0.6666666666666666,0.2857142857142857
+neural,b06_t18,t15_day482,6,18,where is help,yay is help,0.3333333333333333,1.0,0.3333333333333333
+neural,b06_t19,t15_day482,6,19,i hope they need music,i hope they need future,0.2,1.6666666666666667,0.26666666666666666
+neural,b06_t20,t15_day482,6,20,i hope you do not need music,i hope you do not be better,0.2857142857142857,1.0,0.4
+neural,b06_t21,t15_day482,6,21,good faith,hey,1.0,1.0,0.8333333333333334
+neural,b06_t22,t15_day482,6,22,my nurse is coming outside,my yes is an o n,0.8,1.6666666666666667,0.7058823529411765
+neural,b06_t23,t15_day482,6,23,they do not need music,v j not v f c,1.0,1.5,0.75
+neural,b07_t00,t15_day482,7,0,i tell you i feel comfortable,i tell you that i feel comfortable,0.16666666666666666,1.5,0.15
+neural,b07_t01,t15_day482,7,1,what is it you do here,yes is if you give here,0.5,1.25,0.5
+neural,b07_t02,t15_day482,7,2,they need that,they the that,0.3333333333333333,0.8571428571428571,0.375
+neural,b07_t03,t15_day482,7,3,do you like you,g u life u,1.0,1.0,0.3333333333333333
+neural,b07_t04,t15_day482,7,4,tell my family i do not feel hungry,tell my thang i do not fear horry,0.375,1.4,0.38461538461538464
+neural,b07_t05,t15_day482,7,5,you do help,you do help,0.0,1.0,0.0
+neural,b07_t06,t15_day482,7,6,it is not good,who is not you,0.5,1.0,0.5
+neural,b07_t07,t15_day482,7,7,hope it is okay,hope it is okay,0.0,1.0,0.0
+neural,b07_t08,t15_day482,7,8,they are not very tired,they are got fairy,0.6,2.0,0.4
+neural,b07_t09,t15_day482,7,9,yes i am,yes i have,0.3333333333333333,1.0,0.3333333333333333
+neural,b07_t10,t15_day482,7,10,tell my nurse they are not thirsty,no my nurse you are not,0.42857142857142855,3.0,0.5
+neural,b07_t11,t15_day482,7,11,do not,you yeah,1.0,1.0,0.8
+neural,b07_t12,t15_day482,7,12,is my family coming closer,is my family coming this day,0.4,1.5,0.25
+neural,b07_t13,t15_day482,7,13,i feel like that,i felt like that,0.25,1.3333333333333333,0.2
+neural,b07_t14,t15_day482,7,14,i hope you are bad,i hope you are a,0.2,1.0,0.2727272727272727
+neural,b07_t15,t15_day482,7,15,they like my family,they like my family,0.0,0.8571428571428571,0.0
+neural,b07_t16,t15_day482,7,16,they have hope,they have how,0.3333333333333333,1.0,0.25
+neural,b07_t17,t15_day482,7,17,you are not like that,you are not like that,0.0,1.6666666666666667,0.0
+neural,b07_t18,t15_day482,7,18,are you good,are you good,0.0,1.0,0.0
+neural,b07_t19,t15_day482,7,19,you do not have my success,you don't don't have my,0.5,1.0,0.6111111111111112
+neural,b07_t20,t15_day482,7,20,where am i going,where have i going,0.25,1.0,0.2
+neural,b07_t21,t15_day482,7,21,they are bad,they are i,0.3333333333333333,1.0,0.42857142857142855
+neural,b07_t22,t15_day482,7,22,you have,you have,0.0,1.0,0.0
+neural,b07_t23,t15_day482,7,23,they do not have my computer,they do not have why not here,0.5,2.0,0.45
+neural,b08_t00,t15_day482,8,0,hello is it yes,who is a person,0.75,1.0,0.8181818181818182
+neural,b08_t01,t15_day482,8,1,you do not need my nurse,you the guy the my nurse,0.5,1.0,0.5333333333333333
+neural,b08_t02,t15_day482,8,2,is my nurse going,is my nurse going,0.0,0.8,0.0
+neural,b08_t03,t15_day482,8,3,how bad are my glasses,how are my pleasures,0.4,1.0,0.4666666666666667
+neural,b08_t04,t15_day482,8,4,tell my nurse i do not feel thirsty,you my nurse i do not feel fancy,0.25,1.75,0.3181818181818182
+neural,b08_t05,t15_day482,8,5,help my family clean please,have my family lane nory,0.6,1.0,0.45
+neural,b08_t06,t15_day482,8,6,yes my nurse is hungry,yes my nurse is home,0.2,0.6666666666666666,0.3125
+neural,b08_t07,t15_day482,8,7,hope you are right,how you are my,0.5,1.0,0.4
+neural,b08_t08,t15_day482,8,8,how clean are my glasses,how clean are my questions,0.2,2.5,0.3125
+neural,b08_t09,t15_day482,8,9,no i do not have my music,do i do not have my music,0.14285714285714285,1.0,0.10526315789473684
+neural,b08_t10,t15_day482,8,10,no help is coming,may help is coming,0.25,1.0,0.15384615384615385
+neural,b08_t11,t15_day482,8,11,hello is help coming,l a is l coming,0.75,0.7142857142857143,0.3333333333333333
+neural,b08_t12,t15_day482,8,12,you are not going,we are going,0.5,1.0,0.45454545454545453
+neural,b08_t13,t15_day482,8,13,my family is coming here,my family is coming here,0.0,1.0,0.0
+neural,b08_t14,t15_day482,8,14,that is very good bring it,this is very good dream is,0.5,1.25,0.3333333333333333
+neural,b08_t15,t15_day482,8,15,tell my family you feel thirsty,feel my family you feel mesh,0.3333333333333333,3.0,0.3333333333333333
+neural,b08_t16,t15_day482,8,16,they hope my nurse is closer,they how uh my nurse is uh she,0.6666666666666666,2.3333333333333335,0.4117647058823529
+neural,b08_t17,t15_day482,8,17,you hope i am closer,you hulk i am fisture,0.4,1.25,0.5384615384615384
+neural,b08_t18,t15_day482,8,18,what is not hello,what is me um,0.5,1.0,0.5
+neural,b08_t19,t15_day482,8,19,they do not like my nurse,they do not like my nurse,0.0,1.5,0.0
+neural,b08_t20,t15_day482,8,20,what are they not,that is r z z,1.25,1.6666666666666667,0.9
+neural,b08_t21,t15_day482,8,21,are you going outside,are you going outside,0.0,0.8,0.0
+neural,b08_t22,t15_day482,8,22,they like it clean,they like if fine,0.5,2.0,0.36363636363636365
+neural,b08_t23,t15_day482,8,23,hello i like you closer,how i make you curse,0.6,1.25,0.5333333333333333
+neural,b09_t00,t15_day482,9,0,here is my hope closer,where is my hole,0.6,1.0,0.4666666666666667
+neural,b09_t01,t15_day482,9,1,that is comfortable,v is,0.6666666666666666,1.0,0.8666666666666667
+neural,b09_t02,t15_day482,9,2,i hope my nurse is thirsty,i hope my nurse is the same,0.3333333333333333,1.2,0.25
+neural,b09_t03,t15_day482,9,3,they hope you have my faith,they hope you have my faith,0.0,1.0,0.0
+neural,b09_t04,t15_day482,9,4,i have you clean,i have you play,0.25,1.0,0.3
+neural,b09_t05,t15_day482,9,5,my family is not going,my family is not going,0.0,1.6666666666666667,0.0
+neural,b09_t06,t15_day482,9,6,you hope they are coming,you out they are coming,0.2,1.5,0.21428571428571427
+neural,b09_t07,t15_day482,9,7,i do not like my computer,i do not like my career,0.16666666666666666,0.8,0.3684210526315789
+neural,b09_t08,t15_day482,9,8,they are very bad,they are they that,0.5,1.0,0.5454545454545454
+neural,b09_t09,t15_day482,9,9,my success is right here,why is not here,0.6,1.3333333333333333,0.5625
+neural,b09_t10,t15_day482,9,10,hello do i need help,they i me out,0.8,1.0,0.8571428571428571
+neural,b09_t11,t15_day482,9,11,how very right,how very why,0.3333333333333333,1.0,0.2222222222222222
+neural,b09_t12,t15_day482,9,12,feel like you need help,feel right you me have,0.6,1.25,0.4666666666666667
+neural,b09_t13,t15_day482,9,13,they like going outside,hey,1.0,1.0,0.9285714285714286
+neural,b09_t14,t15_day482,9,14,hope they feel not comfortable,hulk they you not the,0.6,0.8,0.7142857142857143
+neural,b09_t15,t15_day482,9,15,i hope they do not need my computer,i am they do not need my home,0.25,1.6,0.4166666666666667
+neural,b09_t16,t15_day482,9,16,what is my faith,what is my thing,0.25,1.3333333333333333,0.3
+neural,b09_t17,t15_day482,9,17,hello here i am outside,you i am how i,0.8,1.25,0.7333333333333333
+neural,b09_t18,t15_day482,9,18,i hope it is goodbye,i hope he is gone,0.4,1.0,0.46153846153846156
+neural,b09_t19,t15_day482,9,19,that is coming up,there is calling how,0.75,1.0,0.5
+neural,b09_t20,t15_day482,9,20,they do not bring it here,they do what my is here,0.5,3.0,0.4375
+neural,b09_t21,t15_day482,9,21,i need faith bring it,i mean faith black ee,0.6,0.8,0.5384615384615384
+neural,b09_t22,t15_day482,9,22,do you bring that,veeew you my my,0.75,1.3333333333333333,0.8181818181818182
+neural,b09_t23,t15_day482,9,23,i like my glasses like that,i lay my question to you what,0.8333333333333334,1.4,0.7222222222222222
+stethoscope,b00_t00,t15_day482,0,0,are they right,mmm mmm mmm,1.0,1.0,1.2857142857142858
+stethoscope,b00_t01,t15_day482,0,1,my family is not very hungry,mm mm mm mm mm mm mm mm,1.3333333333333333,1.6,0.9565217391304348
+stethoscope,b00_t02,t15_day482,0,2,my family is very hungry,mm mm mm mm mm mm,1.2,2.0,0.85
+stethoscope,b00_t03,t15_day482,0,3,clean here,mmm mmm,1.0,1.0,1.0
+stethoscope,b00_t04,t15_day482,0,4,tell my family they are hungry,mm mm mm mm mm mm mm mm,1.3333333333333333,2.0,1.0
+stethoscope,b00_t05,t15_day482,0,5,i like that,mmm mmm mmm mmm,1.3333333333333333,1.3333333333333333,1.7142857142857142
+stethoscope,b00_t06,t15_day482,0,6,is it that,mmm mmm mmm,1.0,1.0,1.2857142857142858
+stethoscope,b00_t07,t15_day482,0,7,i hope i am thirsty,mm mm mm mm mm mm mm,1.4,1.75,1.6666666666666667
+stethoscope,b00_t08,t15_day482,0,8,where is hope,mm mm mm,1.0,1.0,1.0
+stethoscope,b00_t09,t15_day482,0,9,like it please,mmm mmm mmm,1.0,1.0,1.0
+stethoscope,b00_t10,t15_day482,0,10,that is here,mm mm mm,1.0,1.0,1.125
+stethoscope,b00_t11,t15_day482,0,11,outside help,mmm mmm,1.0,1.0,0.8888888888888888
+stethoscope,b00_t12,t15_day482,0,12,nurse is here,mmm mmm,1.0,1.0,1.0
+stethoscope,b00_t13,t15_day482,0,13,you hope that,mm mm mm mm,1.3333333333333333,1.0,1.5
+stethoscope,b00_t14,t15_day482,0,14,do you,mmm mmm,1.0,1.0,1.5
+stethoscope,b00_t15,t15_day482,0,15,you hope they are okay,mm mm mm mm mm mm,1.2,1.5,1.5
+stethoscope,b00_t16,t15_day482,0,16,my glasses are right here,mm mm mm mm mm mm,1.2,3.0,1.0625
+stethoscope,b00_t17,t15_day482,0,17,you are outside,you,0.6666666666666666,0.75,0.7777777777777778
+stethoscope,b00_t18,t15_day482,0,18,hope they feel okay,hmm hmm hmm hmm hmm,1.25,1.0,1.2727272727272727
+stethoscope,b00_t19,t15_day482,0,19,how do they help,hmm hmm hmm hmm,1.0,1.0,1.0
+stethoscope,b00_t20,t15_day482,0,20,is my family very comfortable,mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm,9.6,9.6,5.833333333333333
+stethoscope,b00_t21,t15_day482,0,21,you are not very thirsty,hmm hmm hmm hmm hmm hmm hmm,1.4,1.75,1.3125
+stethoscope,b00_t22,t15_day482,0,22,tell my nurse goodbye,mm mm mm mm mm,1.25,1.0,1.0
+stethoscope,b00_t23,t15_day482,0,23,my music is here,mmm mmm mmm mmm,1.0,1.0,0.8461538461538461
+stethoscope,b01_t00,t15_day482,1,0,music is here,mmm mmm mmm,1.0,1.0,0.9090909090909091
+stethoscope,b01_t01,t15_day482,1,1,i do not do that,mmm mmm mmm mmm mmm mmm mmm,1.4,2.3333333333333335,1.9090909090909092
+stethoscope,b01_t02,t15_day482,1,2,they feel hungry,mmm mmm mmm,1.0,1.0,1.0
+stethoscope,b01_t03,t15_day482,1,3,where they are not,mmm mmm mmm mmm mmm mmm,1.5,1.0,1.7
+stethoscope,b01_t04,t15_day482,1,4,i am not right,mmm mmm mmm mmm mmm,1.25,1.25,1.5555555555555556
+stethoscope,b01_t05,t15_day482,1,5,i do it like that,mmm mmm mmm mmm mmm mmm,1.2,1.2,1.6363636363636365
+stethoscope,b01_t06,t15_day482,1,6,tell my family hello,mmm mmm mmm mmm mmm,1.25,1.25,0.8666666666666667
+stethoscope,b01_t07,t15_day482,1,7,i hope i have nurse,mmm mmm mmm mmm mmm,1.0,1.0,1.3636363636363635
+stethoscope,b01_t08,t15_day482,1,8,feel it,mmm mmm,1.0,1.0,1.2
+stethoscope,b01_t09,t15_day482,1,9,it is going outside,mm mm mm mm mm,1.25,1.0,1.1538461538461537
+stethoscope,b01_t10,t15_day482,1,10,i am that bad,mmm mmm mmm mmm mmm mmm,1.5,3.0,1.8888888888888888
+stethoscope,b01_t11,t15_day482,1,11,where are they going here,mm mm mm mm mm mm mm,1.4,1.75,1.4285714285714286
+stethoscope,b01_t12,t15_day482,1,12,you need my glasses right here,mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm,8.0,16.0,7.526315789473684
+stethoscope,b01_t13,t15_day482,1,13,i hope they need my faith,mm mm mm mm mm mm mm mm,1.3333333333333333,1.6,1.6428571428571428
+stethoscope,b01_t14,t15_day482,1,14,clean that up,mmm mmm mmm,1.0,1.0,1.0
+stethoscope,b01_t15,t15_day482,1,15,you feel bad,mmm mmm mmm,1.0,1.0,1.125
+stethoscope,b01_t16,t15_day482,1,16,what do i have,mmm mmm mmm mmm mmm,1.25,1.0,1.6666666666666667
+stethoscope,b01_t17,t15_day482,1,17,i like music,mm mm mm,1.0,1.5,0.9
+stethoscope,b01_t18,t15_day482,1,18,you feel good,mmm mmm mmm mmm,1.3333333333333333,1.3333333333333333,1.5
+stethoscope,b01_t19,t15_day482,1,19,not very bad,mmm mmm mmm,1.0,1.0,0.9
+stethoscope,b01_t20,t15_day482,1,20,they tell you i am comfortable,mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm,8.0,6.857142857142857,7.05
+stethoscope,b01_t21,t15_day482,1,21,no they are not going,mmm mmm mmm mmm mmm mmm mmm,1.4,3.5,1.6153846153846154
+stethoscope,b01_t22,t15_day482,1,22,yes they have,mmm mmm mmm,1.0,1.0,1.0
+stethoscope,b01_t23,t15_day482,1,23,you clean my computer,you,0.75,1.0,0.875
+stethoscope,b02_t00,t15_day482,2,0,do you like that,um,1.0,1.0,1.0
+stethoscope,b02_t01,t15_day482,2,1,you are right here,mmm mmm mmm mmm,1.0,1.0,1.2
+stethoscope,b02_t02,t15_day482,2,2,tell my family they are not comfortable,mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm,6.857142857142857,16.0,5.0
+stethoscope,b02_t03,t15_day482,2,3,where is that help,mmm mmm mmm mmm mmm,1.25,1.25,1.0833333333333333
+stethoscope,b02_t04,t15_day482,2,4,my nurse is very good,mmm mmm mmm mmm mmm mmm,1.2,1.0,1.1428571428571428
+stethoscope,b02_t05,t15_day482,2,5,i need music,mmm mmm,1.0,1.0,0.9
+stethoscope,b02_t06,t15_day482,2,6,what do you tell my nurse,um,1.0,1.0,0.8666666666666667
+stethoscope,b02_t07,t15_day482,2,7,hope you feel,mm mm mm,1.0,1.0,1.125
+stethoscope,b02_t08,t15_day482,2,8,goodbye what,mmm,1.0,1.0,1.0
+stethoscope,b02_t09,t15_day482,2,9,what is okay,mm mm mm,1.0,1.0,1.125
+stethoscope,b02_t10,t15_day482,2,10,do i,mmm mmm,1.0,1.0,2.0
+stethoscope,b02_t11,t15_day482,2,11,yes i am tired,mm mm mm mm,1.0,2.0,1.0
+stethoscope,b02_t12,t15_day482,2,12,it is that bad,mmm mmm mmm mmm,1.0,1.0,1.2
+stethoscope,b02_t13,t15_day482,2,13,you are closer,mmm mmm mmm,1.0,1.0,1.0
+stethoscope,b02_t14,t15_day482,2,14,are my glasses very good,hmm hmm hmm hmm hmm hmm hmm,1.4,1.4,1.1176470588235294
+stethoscope,b02_t15,t15_day482,2,15,tell my family i am not comfortable,mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm mm,6.857142857142857,12.0,5.148148148148148
+stethoscope,b02_t16,t15_day482,2,16,is my family good,mm mm mm mm mm,1.25,1.6666666666666667,1.0
+stethoscope,b02_t17,t15_day482,2,17,please have faith,mmm mmm mmm,1.0,1.0,1.0
+stethoscope,b02_t18,t15_day482,2,18,my family is not going outside,you,1.0,0.6666666666666666,1.0
+stethoscope,b02_t19,t15_day482,2,19,no i do not feel very comfortable,hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm,13.714285714285714,16.0,11.36
+stethoscope,b02_t20,t15_day482,2,20,you hope it is goodbye,mm mm mm mm mm mm,1.2,1.5,1.2857142857142858
+stethoscope,b02_t21,t15_day482,2,21,you need it here,mmm mmm mmm mmm,1.0,1.3333333333333333,1.2
+stethoscope,b02_t22,t15_day482,2,22,i like how comfortable my family is,you,1.0,0.5,1.0
+stethoscope,b02_t23,t15_day482,2,23,very good here,you,1.0,1.0,1.0
+stethoscope,b03_t00,t15_day482,3,0,tell my nurse i do not feel hungry,um,1.0,1.0,0.9565217391304348
+stethoscope,b03_t01,t15_day482,3,1,tell my family they are thirsty,um,1.0,1.0,0.95
+stethoscope,b03_t02,t15_day482,3,2,my nurse is not good,mmm mmm mmm mmm mmm,1.0,1.25,1.0769230769230769
+stethoscope,b03_t03,t15_day482,3,3,it is that good,mmm mmm mmm mmm,1.0,1.0,1.2
+stethoscope,b03_t04,t15_day482,3,4,i like my nurse,mmm mmm mmm,1.0,1.0,1.0
+stethoscope,b03_t05,t15_day482,3,5,do you have it coming,mmm mmm mmm mmm mmm mmm,1.2,1.2,1.2142857142857142
+stethoscope,b03_t06,t15_day482,3,6,my nurse is not very tired,mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm,8.0,9.6,7.888888888888889
+stethoscope,b03_t07,t15_day482,3,7,i need my nurse,mmm mmm mmm mmm,1.0,1.0,1.2222222222222223
+stethoscope,b03_t08,t15_day482,3,8,please do,mm mm,1.0,1.0,1.0
+stethoscope,b03_t09,t15_day482,3,9,i need my computer right here,um,1.0,1.0,0.9
+stethoscope,b03_t10,t15_day482,3,10,i like how they tell it,mmm mmm mmm mmm mmm mmm mmm mmm,1.3333333333333333,2.0,1.7692307692307692
+stethoscope,b03_t11,t15_day482,3,11,no my nurse is not coming here,hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm,13.714285714285714,24.0,14.2
+stethoscope,b03_t12,t15_day482,3,12,what is that like,mmm mmm mmm mmm,1.0,1.0,1.0909090909090908
+stethoscope,b03_t13,t15_day482,3,13,they do not like my family,mm mm mm mm mm mm mm mm,1.3333333333333333,1.6,1.2222222222222223
+stethoscope,b03_t14,t15_day482,3,14,my faith is good,mmm mmm mmm mmm,1.0,1.0,1.1
+stethoscope,b03_t15,t15_day482,3,15,going good,mmm mmm,1.0,1.0,1.0
+stethoscope,b03_t16,t15_day482,3,16,how they do,mmm,1.0,1.0,1.0
+stethoscope,b03_t17,t15_day482,3,17,they are not clean,mm mm mm mm,1.0,1.0,1.0909090909090908
+stethoscope,b03_t18,t15_day482,3,18,i am not good,mmmm mmmm mmmm,1.0,1.0,0.8888888888888888
+stethoscope,b03_t19,t15_day482,3,19,my success is closer,mm mm mm mm,1.0,1.0,0.8666666666666667
+stethoscope,b03_t20,t15_day482,3,20,you do that,mm mm mm,1.0,1.0,1.2857142857142858
+stethoscope,b03_t21,t15_day482,3,21,how do you do what,mmm mmm mmm mmm mmm,1.0,1.25,1.3636363636363635
+stethoscope,b03_t22,t15_day482,3,22,have not,mmm mmm,1.0,1.0,1.0
+stethoscope,b03_t23,t15_day482,3,23,that is not comfortable,you,1.0,0.8,1.0
+stethoscope,b04_t00,t15_day482,4,0,you are very tired,mm mm mm mm mm,1.25,1.0,1.1666666666666667
+stethoscope,b04_t01,t15_day482,4,1,yes like that,mmm mmm mmm,1.0,1.0,0.8888888888888888
+stethoscope,b04_t02,t15_day482,4,2,where is my family going,mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm,19.2,16.0,16.764705882352942
+stethoscope,b04_t03,t15_day482,4,3,tell my family i am comfortable,um,1.0,1.0,0.9166666666666666
+stethoscope,b04_t04,t15_day482,4,4,my music is my hope,mm mm mm mm mm mm,1.2,1.5,1.0
+stethoscope,b04_t05,t15_day482,4,5,where are they,mmmm mmmm mmmm,1.0,1.0,1.0
+stethoscope,b04_t06,t15_day482,4,6,you are,mmm mmm,1.0,1.0,1.5
+stethoscope,b04_t07,t15_day482,4,7,they do not have nurse,mmm mmm mmm mmm mmm mmm,1.2,1.0,1.3846153846153846
+stethoscope,b04_t08,t15_day482,4,8,they do here,mmm mmm mmm,1.0,1.0,1.2857142857142858
+stethoscope,b04_t09,t15_day482,4,9,you are going,mm mm mm,1.0,1.0,1.125
+stethoscope,b04_t10,t15_day482,4,10,i hope you do okay,you,0.8,1.0,0.8181818181818182
+stethoscope,b04_t11,t15_day482,4,11,tell my family i do not feel thirsty,hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm,12.0,32.0,11.4
+stethoscope,b04_t12,t15_day482,4,12,it is coming here,mm mm mm mm mm,1.25,1.0,1.1666666666666667
+stethoscope,b04_t13,t15_day482,4,13,yes i am going here,mmm mmm mmm mmm mmm mmm mmm,1.4,1.75,1.4615384615384615
+stethoscope,b04_t14,t15_day482,4,14,they hope you have faith,hmm hmm hmm hmm hmm hmm hmm,1.4,1.4,1.4615384615384615
+stethoscope,b04_t15,t15_day482,4,15,how bad is it going,mm mm mm mm mm mm,1.2,1.0,1.3846153846153846
+stethoscope,b04_t16,t15_day482,4,16,you are tired,mm mm mm,1.0,1.0,1.125
+stethoscope,b04_t17,t15_day482,4,17,hope they feel right,mmm mmm mmm mmm,1.0,1.0,1.0909090909090908
+stethoscope,b04_t18,t15_day482,4,18,hope is coming,mmm mmm mmm,1.0,1.0,0.9
+stethoscope,b04_t19,t15_day482,4,19,how do you do it right here,mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm,1.4285714285714286,2.5,1.875
+stethoscope,b04_t20,t15_day482,4,20,have faith,mmm mmm,1.0,1.0,1.0
+stethoscope,b04_t21,t15_day482,4,21,i hope you have hope,mmm mmm mmm mmm mmm mmm mmm,1.4,1.4,1.75
+stethoscope,b04_t22,t15_day482,4,22,what is where,mmm mmm mmm,1.0,1.0,1.0
+stethoscope,b04_t23,t15_day482,4,23,how thirsty is my family,hmm hmm hmm hmm hmm hmm,1.2,1.0,0.9411764705882353
+stethoscope,b05_t00,t15_day482,5,0,do you have it here,hmm hmm hmm hmm hmm hmm,1.2,2.0,1.3333333333333333
+stethoscope,b05_t01,t15_day482,5,1,yes i am coming here,mmm mmm mmm mmm mmm mmm mmm,1.4,1.1666666666666667,1.2857142857142858
+stethoscope,b05_t02,t15_day482,5,2,very not good,mm mm mm mm mm,1.6666666666666667,1.0,1.4
+stethoscope,b05_t03,t15_day482,5,3,please tell my family i need my computer,mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm,1.625,6.5,1.1724137931034482
+stethoscope,b05_t04,t15_day482,5,4,i have no music,mmm mmm mmm mmm mmm,1.25,1.0,1.1666666666666667
+stethoscope,b05_t05,t15_day482,5,5,i clean up,mmm mmm mmm,1.0,1.0,1.2857142857142858
+stethoscope,b05_t06,t15_day482,5,6,they hope i have my glasses,mmm mmm mmm mmm mmm mmm mmm,1.1666666666666667,2.3333333333333335,1.1764705882352942
+stethoscope,b05_t07,t15_day482,5,7,you need my faith,mmm mmm mmm mmm mmm,1.25,1.0,1.4
+stethoscope,b05_t08,t15_day482,5,8,i hope they feel good,mmm mmm mmm mmm mmm mmm mmm,1.4,2.3333333333333335,1.75
+stethoscope,b05_t09,t15_day482,5,9,i am very good,mmm mmm mmm mmm mmm,1.25,1.6666666666666667,1.3
+stethoscope,b05_t10,t15_day482,5,10,very good music,mmm mmm mmm,1.0,1.0,0.8461538461538461
+stethoscope,b05_t11,t15_day482,5,11,i clean it,mmm mmm mmm,1.0,1.5,1.2857142857142858
+stethoscope,b05_t12,t15_day482,5,12,yes my nurse is coming here,mmm mmm mmm mmm mmm mmm mmm mmm mmm,1.5,3.0,1.3333333333333333
+stethoscope,b05_t13,t15_day482,5,13,what do they tell my family,you,1.0,0.6666666666666666,0.9444444444444444
+stethoscope,b05_t14,t15_day482,5,14,bring up,mmm mmm,1.0,1.0,1.0
+stethoscope,b05_t15,t15_day482,5,15,do you need help,hmm hmm hmm hmm hmm,1.25,1.0,1.2727272727272727
+stethoscope,b05_t16,t15_day482,5,16,coming here,mmm mmm,1.0,1.0,0.875
+stethoscope,b05_t17,t15_day482,5,17,i hope you have,mmm mmm mmm mmm,1.0,1.3333333333333333,1.3333333333333333
+stethoscope,b05_t18,t15_day482,5,18,what do you feel like,mm mm mm mm mm mm mm,1.4,1.75,1.6153846153846154
+stethoscope,b05_t19,t15_day482,5,19,they need it coming up,mmm mmm mmm mmm mmm mmm mmm,1.4,1.75,1.4285714285714286
+stethoscope,b05_t20,t15_day482,5,20,i am not very thirsty,,1.0,1.0,1.0
+stethoscope,b05_t21,t15_day482,5,21,yes they are coming,mmm mmm mmm mmm mmm,1.25,1.0,1.0833333333333333
+stethoscope,b05_t22,t15_day482,5,22,you do not like my computer,mm mm mm mm mm mm mm mm,1.3333333333333333,2.0,1.1
+stethoscope,b05_t23,t15_day482,5,23,tell my nurse i am not hungry,um,1.0,1.0,0.95
+stethoscope,b06_t00,t15_day482,6,0,they do not have family,mm mm mm mm mm mm,1.2,2.0,1.0625
+stethoscope,b06_t01,t15_day482,6,1,you have faith,mm mm mm,1.0,1.0,1.125
+stethoscope,b06_t02,t15_day482,6,2,they have not,mmm mmm mmm,1.0,1.0,1.125
+stethoscope,b06_t03,t15_day482,6,3,i hope they are not here,mmm mmm mmm mmm mmm mmm mmm,1.1666666666666667,1.75,1.5
+stethoscope,b06_t04,t15_day482,6,4,faith is very good,mmm mmm mmm mmm,1.0,1.0,1.0
+stethoscope,b06_t05,t15_day482,6,5,i hope they are hungry,um,1.0,1.0,0.9285714285714286
+stethoscope,b06_t06,t15_day482,6,6,you are not clean,you,0.75,1.0,0.8181818181818182
+stethoscope,b06_t07,t15_day482,6,7,how do you like music,mm mm mm mm mm mm,1.2,1.2,1.1333333333333333
+stethoscope,b06_t08,t15_day482,6,8,i have no need,mmm mmm mmm mmm,1.0,2.0,1.3333333333333333
+stethoscope,b06_t09,t15_day482,6,9,they hope i am going,mm mm mm mm mm mm,1.2,1.5,1.4166666666666667
+stethoscope,b06_t10,t15_day482,6,10,how right,mmm mmm,1.0,1.0,1.2
+stethoscope,b06_t11,t15_day482,6,11,they are right here,mm mm mm mm,1.0,1.0,1.2
+stethoscope,b06_t12,t15_day482,6,12,they are clean,mm mm mm,1.0,1.0,1.125
+stethoscope,b06_t13,t15_day482,6,13,is my computer very bad,mm mm mm mm mm mm mm,1.4,1.1666666666666667,0.9473684210526315
+stethoscope,b06_t14,t15_day482,6,14,you hope my family is not here,you,0.8571428571428571,1.0,0.9047619047619048
+stethoscope,b06_t15,t15_day482,6,15,how good is it,mmm mmm mmm mmm mmm,1.25,1.6666666666666667,1.6666666666666667
+stethoscope,b06_t16,t15_day482,6,16,i do not have music,mmm mmm mmm mmm mmm mmm,1.2,1.5,1.1333333333333333
+stethoscope,b06_t17,t15_day482,6,17,very right,mmm mmm,1.0,1.0,0.8571428571428571
+stethoscope,b06_t18,t15_day482,6,18,where is help,mmm mmm mmm,1.0,1.0,0.8888888888888888
+stethoscope,b06_t19,t15_day482,6,19,i hope they need music,mmm mmm mmm mmm mmm mmm,1.2,2.0,1.1333333333333333
+stethoscope,b06_t20,t15_day482,6,20,i hope you do not need music,you,0.8571428571428571,0.8333333333333334,0.9
+stethoscope,b06_t21,t15_day482,6,21,good faith,mmm mmm,1.0,1.0,1.0
+stethoscope,b06_t22,t15_day482,6,22,my nurse is coming outside,mm hmm,1.0,1.0,0.8235294117647058
+stethoscope,b06_t23,t15_day482,6,23,they do not need music,mm mm mm mm mm mm,1.2,1.5,1.0625
+stethoscope,b07_t00,t15_day482,7,0,i tell you i feel comfortable,um,1.0,1.0,0.9
+stethoscope,b07_t01,t15_day482,7,1,what is it you do here,mm hmm mm hmm mm hmm mm hmm mm hmm,1.6666666666666667,2.5,2.0
+stethoscope,b07_t02,t15_day482,7,2,they need that,mmm mmm mmm,1.0,1.0,1.125
+stethoscope,b07_t03,t15_day482,7,3,do you like you,mm mm mm mm mm,1.25,1.25,1.6666666666666667
+stethoscope,b07_t04,t15_day482,7,4,tell my family i do not feel hungry,mm mm mm mm mm mm mm mm mm mm mm mm mm,1.625,2.6,1.3846153846153846
+stethoscope,b07_t05,t15_day482,7,5,you do help,mmm mmm mmm,1.0,1.0,1.125
+stethoscope,b07_t06,t15_day482,7,6,it is not good,mmm mmm mmm mmm mmm,1.25,1.0,1.5
+stethoscope,b07_t07,t15_day482,7,7,hope it is okay,mmm mmm mmm mmm mmm,1.25,1.6666666666666667,1.5
+stethoscope,b07_t08,t15_day482,7,8,they are not very tired,hmm,1.0,1.0,1.0
+stethoscope,b07_t09,t15_day482,7,9,yes i am,mmm mmm mmm,1.0,1.0,1.1666666666666667
+stethoscope,b07_t10,t15_day482,7,10,tell my nurse they are not thirsty,hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm,13.714285714285714,48.0,14.35
+stethoscope,b07_t11,t15_day482,7,11,do not,mmm mmm,1.0,1.0,1.2
+stethoscope,b07_t12,t15_day482,7,12,is my family coming closer,mm mm mm mm mm mm mm mm,1.6,2.0,1.05
+stethoscope,b07_t13,t15_day482,7,13,i feel like that,mm mm mm mm mm,1.25,1.6666666666666667,1.5
+stethoscope,b07_t14,t15_day482,7,14,i hope you are bad,mmm mmm mmm mmm mmm mmm,1.2,1.2,1.6363636363636365
+stethoscope,b07_t15,t15_day482,7,15,they like my family,mmm mmm mmm mmm,1.0,1.0,0.8461538461538461
+stethoscope,b07_t16,t15_day482,7,16,they have hope,mmm mmm mmm,1.0,1.0,1.125
+stethoscope,b07_t17,t15_day482,7,17,you are not like that,mm mm mm mm mm mm,1.2,2.0,1.3846153846153846
+stethoscope,b07_t18,t15_day482,7,18,are you good,mmm mmm mmm mmm,1.3333333333333333,1.0,1.7142857142857142
+stethoscope,b07_t19,t15_day482,7,19,you do not have my success,you,0.8333333333333334,1.0,0.8888888888888888
+stethoscope,b07_t20,t15_day482,7,20,where am i going,mm mm mm mm,1.0,1.0,1.0
+stethoscope,b07_t21,t15_day482,7,21,they are bad,mm mm mm,1.0,1.0,1.2857142857142858
+stethoscope,b07_t22,t15_day482,7,22,you have,mmm mmm,1.0,1.0,1.2
+stethoscope,b07_t23,t15_day482,7,23,they do not have my computer,you,1.0,1.0,0.9
+stethoscope,b08_t00,t15_day482,8,0,hello is it yes,mmm mmm mmm mmm,1.0,1.0,1.0
+stethoscope,b08_t01,t15_day482,8,1,you do not need my nurse,mmm mmm mmm mmm mmm mmm,1.0,1.0,1.1333333333333333
+stethoscope,b08_t02,t15_day482,8,2,is my nurse going,mmm mmm mmm mmm mmm,1.25,1.0,1.2727272727272727
+stethoscope,b08_t03,t15_day482,8,3,how bad are my glasses,mm mm mm mm mm mm,1.2,1.5,1.1333333333333333
+stethoscope,b08_t04,t15_day482,8,4,tell my nurse i do not feel thirsty,um,1.0,1.0,0.9545454545454546
+stethoscope,b08_t05,t15_day482,8,5,help my family clean please,um,1.0,1.0,0.95
+stethoscope,b08_t06,t15_day482,8,6,yes my nurse is hungry,mm hmm mm hmm mm hmm mm hmm,1.6,1.3333333333333333,1.25
+stethoscope,b08_t07,t15_day482,8,7,hope you are right,mmm mmm mmm mmm,1.0,1.0,1.2
+stethoscope,b08_t08,t15_day482,8,8,how clean are my glasses,mm hmm mm hmm mm hmm mm hmm,1.6,4.0,1.3125
+stethoscope,b08_t09,t15_day482,8,9,no i do not have my music,you,1.0,1.0,0.8947368421052632
+stethoscope,b08_t10,t15_day482,8,10,no help is coming,mmm mmm mmm mmm,1.0,1.0,0.9230769230769231
+stethoscope,b08_t11,t15_day482,8,11,hello is help coming,um,1.0,1.0,0.8666666666666667
+stethoscope,b08_t12,t15_day482,8,12,you are not going,mmm mmm mmm mmm,1.0,1.0,1.0909090909090908
+stethoscope,b08_t13,t15_day482,8,13,my family is coming here,mmm mmm mmm mmm mmm,1.0,1.0,0.8333333333333334
+stethoscope,b08_t14,t15_day482,8,14,that is very good bring it,mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm,16.0,24.0,15.944444444444445
+stethoscope,b08_t15,t15_day482,8,15,tell my family you feel thirsty,hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm,16.0,48.0,13.571428571428571
+stethoscope,b08_t16,t15_day482,8,16,they hope my nurse is closer,um,1.0,1.0,0.9411764705882353
+stethoscope,b08_t17,t15_day482,8,17,you hope i am closer,hmm,1.0,1.0,0.8461538461538461
+stethoscope,b08_t18,t15_day482,8,18,what is not hello,mmm mmm mmm mmm,1.0,1.0,1.0
+stethoscope,b08_t19,t15_day482,8,19,they do not like my nurse,you,1.0,1.0,0.9333333333333333
+stethoscope,b08_t20,t15_day482,8,20,what are they not,mmm mmm mmm mmm mmm mmm,1.5,2.0,1.8
+stethoscope,b08_t21,t15_day482,8,21,are you going outside,mm mm mm mm mm,1.25,1.0,1.1538461538461537
+stethoscope,b08_t22,t15_day482,8,22,they like it clean,mmm mmm mmm mmm,1.0,2.0,1.0909090909090908
+stethoscope,b08_t23,t15_day482,8,23,hello i like you closer,mm hmm mm hmm mm hmm,1.2,1.5,1.0666666666666667
+stethoscope,b09_t00,t15_day482,9,0,here is my hope closer,you,1.0,0.75,1.0
+stethoscope,b09_t01,t15_day482,9,1,that is comfortable,mmm mmm mmm,1.0,1.0,0.9333333333333333
+stethoscope,b09_t02,t15_day482,9,2,i hope my nurse is thirsty,hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm hmm,16.0,19.2,17.875
+stethoscope,b09_t03,t15_day482,9,3,they hope you have my faith,mmm mmm mmm mmm mmm mmm mmm,1.1666666666666667,1.1666666666666667,1.3333333333333333
+stethoscope,b09_t04,t15_day482,9,4,i have you clean,mmm mmm mmm mmm,1.0,1.0,1.2
+stethoscope,b09_t05,t15_day482,9,5,my family is not going,um,1.0,1.0,0.9411764705882353
+stethoscope,b09_t06,t15_day482,9,6,you hope they are coming,oh,1.0,1.0,0.9285714285714286
+stethoscope,b09_t07,t15_day482,9,7,i do not like my computer,you,1.0,1.0,0.8947368421052632
+stethoscope,b09_t08,t15_day482,9,8,they are very bad,um,1.0,1.0,1.0
+stethoscope,b09_t09,t15_day482,9,9,my success is right here,um,1.0,1.0,0.9375
+stethoscope,b09_t10,t15_day482,9,10,hello do i need help,um,1.0,1.0,0.9285714285714286
+stethoscope,b09_t11,t15_day482,9,11,how very right,um,1.0,1.0,1.0
+stethoscope,b09_t12,t15_day482,9,12,feel like you need help,um,1.0,1.0,1.0
+stethoscope,b09_t13,t15_day482,9,13,they like going outside,mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm mmm,24.0,19.2,20.571428571428573
+stethoscope,b09_t14,t15_day482,9,14,hope they feel not comfortable,um,1.0,1.0,0.9047619047619048
+stethoscope,b09_t15,t15_day482,9,15,i hope they do not need my computer,um,1.0,1.0,0.9166666666666666
+stethoscope,b09_t16,t15_day482,9,16,what is my faith,mmm mmm mmm mmm,1.0,1.3333333333333333,1.1
+stethoscope,b09_t17,t15_day482,9,17,hello here i am outside,mm hmm mm hmm mm hmm,1.2,1.5,1.0
+stethoscope,b09_t18,t15_day482,9,18,i hope it is goodbye,mmm mmm mmm mmm mmm mmm,1.2,2.0,1.3846153846153846
+stethoscope,b09_t19,t15_day482,9,19,that is coming up,mmm mmm mmm mmm mmm,1.25,1.0,1.1666666666666667
+stethoscope,b09_t20,t15_day482,9,20,they do not bring it here,mmm mmm mmm mmm mmm mmm mmm,1.1666666666666667,3.5,1.3125
+stethoscope,b09_t21,t15_day482,9,21,i need faith bring it,mmm mmm mmm mmm mmm mmm mmm,1.4,1.4,1.6153846153846154
+stethoscope,b09_t22,t15_day482,9,22,do you bring that,mmm mmm mmm mmm,1.0,1.3333333333333333,1.0909090909090908
+stethoscope,b09_t23,t15_day482,9,23,i like my glasses like that,mm mm mm mm mm mm mm mm mm mm mm mm mm mm,2.3333333333333335,2.8,2.2777777777777777

@@ -1,0 +1,27 @@
+{
+  "subject": "subj01",
+  "seed": 42,
+  "split_counts": {
+    "train": 7841,
+    "validation": 1000,
+    "test": 1000
+  },
+  "roi_groups": {
+    "early": [
+      "prf-visualrois"
+    ],
+    "higher": [
+      "floc-faces",
+      "floc-bodies",
+      "floc-places",
+      "floc-words"
+    ],
+    "combined": [
+      "prf-visualrois",
+      "floc-faces",
+      "floc-bodies",
+      "floc-places",
+      "floc-words"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+Order per example: beep, then neural, then closedloop
+
+1. [t15_day110_t006] cue: i have been there
+   neural       Whisper: i have been there                        WER 0.00
+   closedloop   Whisper: i am there                               WER 0.50
+2. [t15_day174_t059] cue: everything will change with time
+   neural       Whisper: everything will change beliefs time      WER 0.20
+   closedloop   Whisper: everything will change with time         WER 0.00
+3. [t15_day186_t061] cue: i am looking for my watch
+   neural       Whisper: i am worthy for my wife                  WER 0.33
+   closedloop   Whisper: i am looking for my white                WER 0.17
+4. [t15_day181_t133] cue: could you please set up a call with him
+   neural       Whisper: can you please that i have a call with him WER 0.44
+   closedloop   Whisper: can you please get a call with m         WER 0.44
+5. [t15_day188_t113] cue: these are the best years believe me
+   neural       Whisper: this are the pass you only me            WER 0.57
+   closedloop   Whisper: this power the pass never only me        WER 0.71
+6. [t15_day181_t190] cue: they did not show up that day
+   neural       Whisper: they she i isaru i that eh               WER 0.71
+   closedloop   Whisper: they think that you have that thing      WER 0.71
+7. [t15_day195_t293] cue: they won't care what we think
+   neural       Whisper: no i wasn't here what me think           WER 0.83
+   closedloop   Whisper: they were here what they think           WER 0.50
+8. [t15_day186_t262] cue: w a s
+   neural       Whisper: a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a WER 15.67
+   closedloop   Whisper: coming as                                WER 1.00

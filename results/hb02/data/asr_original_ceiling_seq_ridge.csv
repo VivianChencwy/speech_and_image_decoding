@@ -1,0 +1,201 @@
+cond,trial,word,hyp,open_correct,closed_pick,closed_rank,control_rank
+original,0,hammer,hammer,1,hammer,0,13
+original,1,vase,vase,1,vase,0,31
+original,2,umbrella,umbrella,1,umbrella,0,32
+original,3,gun,done,0,gun,0,18
+original,4,key,t,0,key,0,11
+original,5,cow,cow,1,cow,0,13
+original,6,couch,couch,1,couch,0,5
+original,7,glasses,glasses,1,glasses,0,9
+original,8,airplane,airplane,1,airplane,0,14
+original,9,leg,leg,1,leg,0,26
+original,10,cow,cows,0,cow,0,28
+original,11,table,table,1,table,0,3
+original,12,airplane,airplane,1,airplane,0,28
+original,13,fork,fork,1,fork,0,18
+original,14,hammer,hammer,1,hammer,0,17
+original,15,gun,god,0,gun,0,15
+original,16,kite,kite,1,kite,0,26
+original,17,lock,lock,1,lock,0,4
+original,18,cat,cut,0,cat,0,2
+original,19,umbrella,umbrella,1,umbrella,0,-1
+original,20,knife,a knife,1,knife,0,18
+original,21,house,a house,1,house,0,16
+original,22,arrow,an arrow,1,arrow,0,21
+original,23,toe,at the,0,well,9,11
+original,24,pencil,a pencil,1,pencil,0,19
+original,25,watch,a watch,1,watch,0,21
+original,26,kite,a kite,1,kite,0,29
+original,27,violin,a violin,1,violin,0,19
+original,28,box,a box,1,box,0,19
+original,29,bread,a little,0,well,18,4
+original,30,window,a window,1,window,0,8
+original,31,mouse,a mouse,1,mouse,0,11
+original,32,ball,a ball,1,ball,0,27
+original,33,hat,a hat,1,hat,0,27
+original,34,pencil,a pencil,1,pencil,0,12
+original,35,gun,a gun,1,gun,0,19
+original,36,cake,a cake,1,cake,0,4
+original,37,knife,a knife,1,knife,0,30
+original,38,couch,a couple,0,well,4,32
+original,39,crown,a crown,1,crown,0,25
+original,40,window,window,1,window,0,10
+original,41,fork,fork,1,fork,0,29
+original,42,hat,hat,1,hat,0,15
+original,43,well,well,1,well,0,10
+original,44,e,envelope,0,well,-1,1
+original,45,bed,ben,0,bed,0,16
+original,46,hammer,hammer,1,hammer,0,4
+original,47,gun,good,0,gun,0,29
+original,48,ball,well,0,well,1,20
+original,49,flag,flag,1,flag,0,27
+ceiling,0,hammer,hammer,1,hammer,0,13
+ceiling,1,vase,vase,1,vase,0,30
+ceiling,2,umbrella,umbrella,1,umbrella,0,32
+ceiling,3,gun,done,0,gun,0,20
+ceiling,4,key,t,0,key,0,14
+ceiling,5,cow,ciao,0,cow,0,13
+ceiling,6,couch,couch,1,couch,0,4
+ceiling,7,glasses,glasses,1,glasses,0,14
+ceiling,8,airplane,airplane,1,airplane,0,15
+ceiling,9,leg,leg,1,leg,0,27
+ceiling,10,cow,cows,0,cow,0,28
+ceiling,11,table,table,1,table,0,4
+ceiling,12,airplane,airplane,1,airplane,0,28
+ceiling,13,fork,fork,1,fork,0,17
+ceiling,14,hammer,hammer,1,hammer,0,19
+ceiling,15,gun,gone,0,gun,0,18
+ceiling,16,kite,kite,1,kite,0,25
+ceiling,17,lock,luck,0,lock,0,3
+ceiling,18,cat,cut,0,cat,0,3
+ceiling,19,umbrella,umbrella,1,umbrella,0,-1
+ceiling,20,knife,a knife,1,knife,0,17
+ceiling,21,house,a house,1,house,0,15
+ceiling,22,arrow,an arrow,1,arrow,0,20
+ceiling,23,toe,so,0,well,11,13
+ceiling,24,pencil,a pencil,1,pencil,0,19
+ceiling,25,watch,a watch,1,watch,0,20
+ceiling,26,kite,a kite,1,kite,0,26
+ceiling,27,violin,violin,1,violin,0,17
+ceiling,28,box,a box,1,box,0,20
+ceiling,29,bread,uh look,0,well,18,7
+ceiling,30,window,a window,1,window,0,11
+ceiling,31,mouse,a mouse,1,mouse,0,8
+ceiling,32,ball,a ball,1,ball,0,25
+ceiling,33,hat,a hat,1,hat,0,24
+ceiling,34,pencil,a pencil,1,pencil,0,13
+ceiling,35,gun,a gun,1,gun,0,19
+ceiling,36,cake,a cake,1,cake,0,4
+ceiling,37,knife,a knife,1,knife,0,31
+ceiling,38,couch,a,0,well,3,32
+ceiling,39,crown,a crown,1,crown,0,19
+ceiling,40,window,window,1,window,0,11
+ceiling,41,fork,fork,1,fork,0,29
+ceiling,42,hat,hat,1,hat,0,13
+ceiling,43,well,well,1,well,0,8
+ceiling,44,e,envelope,0,well,-1,1
+ceiling,45,bed,bed,1,bed,0,17
+ceiling,46,hammer,hammer,1,hammer,0,3
+ceiling,47,gun,good,0,gun,0,29
+ceiling,48,ball,well,0,well,1,15
+ceiling,49,flag,flag,1,flag,0,27
+seq,0,hammer,um,0,well,2,11
+seq,1,vase,no,0,well,18,32
+seq,2,umbrella,i love it,0,well,3,7
+seq,3,gun,yes,0,well,20,7
+seq,4,key,mm,0,well,14,13
+seq,5,cow,um,0,well,21,11
+seq,6,couch,eh,0,well,28,9
+seq,7,glasses,and that's it,0,well,1,16
+seq,8,airplane,bye mom,0,well,25,11
+seq,9,leg,yeah,0,well,12,28
+seq,10,cow,bye,0,well,28,19
+seq,11,table,mm hmm,0,well,8,16
+seq,12,airplane,mm hmm,0,well,27,11
+seq,13,fork,bye,0,well,31,32
+seq,14,hammer,bye,0,well,13,12
+seq,15,gun,bye,0,well,15,6
+seq,16,kite,bye,0,well,21,27
+seq,17,lock,bye,0,well,6,2
+seq,18,cat,peace,0,bed,5,1
+seq,19,umbrella,love,0,well,11,-1
+seq,20,knife,mm hmm,0,well,12,7
+seq,21,house,i love it,0,well,1,2
+seq,22,arrow,hello,0,well,11,22
+seq,23,toe,bye,0,well,9,12
+seq,24,pencil,ever,0,well,32,25
+seq,25,watch,well,0,well,3,14
+seq,26,kite,uh huh,0,well,27,21
+seq,27,violin,mm hmm,0,well,8,14
+seq,28,box,i don't know,0,well,10,20
+seq,29,bread,thank you,0,well,17,1
+seq,30,window,mm hmm,0,well,3,29
+seq,31,mouse,mm hmm,0,well,9,31
+seq,32,ball,mm hmm,0,well,12,17
+seq,33,hat,mm hmm,0,well,10,27
+seq,34,pencil,i love you,0,well,14,31
+seq,35,gun,uh,0,well,23,17
+seq,36,cake,perfect,0,well,5,7
+seq,37,knife,yeah,0,well,19,29
+seq,38,couch,bye,0,well,28,25
+seq,39,crown,well,0,well,9,11
+seq,40,window,okay,0,well,5,25
+seq,41,fork,bye,0,well,28,26
+seq,42,hat,bye,0,well,2,9
+seq,43,well,love,0,well,0,20
+seq,44,e,i don't know,0,well,-1,13
+seq,45,bed,bye,0,well,4,25
+seq,46,hammer,okay,0,well,5,1
+seq,47,gun,eh,0,well,20,21
+seq,48,ball,oh,0,well,1,16
+seq,49,flag,bye,0,well,16,30
+ridge,0,hammer,,0,well,9,1
+ridge,1,vase,thank you,0,well,31,27
+ridge,2,umbrella,thank you,0,well,32,20
+ridge,3,gun,,0,well,8,14
+ridge,4,key,thank you,0,well,1,19
+ridge,5,cow,thank you,0,well,14,11
+ridge,6,couch,thank you,0,well,30,5
+ridge,7,glasses,thank you,0,well,23,14
+ridge,8,airplane,thank you,0,well,26,10
+ridge,9,leg,bye,0,well,25,27
+ridge,10,cow,thank you,0,well,18,7
+ridge,11,table,thank you,0,well,9,18
+ridge,12,airplane,uh,0,well,22,30
+ridge,13,fork,,0,well,26,29
+ridge,14,hammer,bye,0,well,5,11
+ridge,15,gun,thank you,0,well,13,12
+ridge,16,kite,thank you,0,well,32,27
+ridge,17,lock,bye,0,well,3,15
+ridge,18,cat,bye,0,well,13,0
+ridge,19,umbrella,thank you,0,well,26,-1
+ridge,20,knife,thank you,0,well,28,4
+ridge,21,house,,0,well,4,6
+ridge,22,arrow,,0,well,10,5
+ridge,23,toe,thank you,0,well,14,17
+ridge,24,pencil,bye,0,well,31,21
+ridge,25,watch,bye,0,well,4,10
+ridge,26,kite,thank you,0,well,24,32
+ridge,27,violin,,0,well,23,29
+ridge,28,box,,0,well,12,8
+ridge,29,bread,you,0,well,23,2
+ridge,30,window,thank you,0,well,14,20
+ridge,31,mouse,,0,well,5,30
+ridge,32,ball,thank you,0,well,8,23
+ridge,33,hat,thank you,0,well,7,28
+ridge,34,pencil,thank you,0,well,31,27
+ridge,35,gun,thank you,0,well,16,22
+ridge,36,cake,amen,0,well,22,10
+ridge,37,knife,thank you,0,well,28,23
+ridge,38,couch,thank you,0,well,29,31
+ridge,39,crown,thank you,0,well,14,6
+ridge,40,window,all right,0,well,17,19
+ridge,41,fork,thank you,0,well,24,31
+ridge,42,hat,thank you,0,well,9,3
+ridge,43,well,thank you,0,well,0,12
+ridge,44,e,thank you,0,well,-1,25
+ridge,45,bed,bye,0,well,1,26
+ridge,46,hammer,thank you,0,well,7,5
+ridge,47,gun,thank you,0,well,16,19
+ridge,48,ball,all right,0,well,6,15
+ridge,49,flag,,0,well,20,25

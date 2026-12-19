@@ -1,0 +1,151 @@
+cond,trial,word,hyp,open_correct,closed_pick,closed_rank,control_rank
+trial_ridge,0,hammer,mm,0,well,3,8
+trial_ridge,1,vase,thanks,0,well,16,17
+trial_ridge,2,umbrella,uh huh,0,well,23,21
+trial_ridge,3,gun,no,0,well,10,24
+trial_ridge,4,key,mm hmm,0,well,7,8
+trial_ridge,5,cow,you,0,well,24,10
+trial_ridge,6,couch,thank you,0,well,31,10
+trial_ridge,7,glasses,no,0,well,17,15
+trial_ridge,8,airplane,uh,0,well,18,5
+trial_ridge,9,leg,mm hmm,0,well,24,32
+trial_ridge,10,cow,all right,0,well,21,18
+trial_ridge,11,table,bye,0,well,3,17
+trial_ridge,12,airplane,mm hmm,0,well,25,14
+trial_ridge,13,fork,yeah,0,well,19,29
+trial_ridge,14,hammer,all right,0,well,7,12
+trial_ridge,15,gun,bye,0,well,22,14
+trial_ridge,16,kite,and,0,bed,20,26
+trial_ridge,17,lock,bye,0,well,14,6
+trial_ridge,18,cat,pat,0,bed,1,2
+trial_ridge,19,umbrella,i don't know,0,well,12,-1
+trial_ridge,20,knife,um,0,well,27,1
+trial_ridge,21,house,thank you,0,well,8,7
+trial_ridge,22,arrow,mmm,0,well,16,21
+trial_ridge,23,toe,mm hmm,0,well,26,1
+trial_ridge,24,pencil,thank you,0,well,22,21
+trial_ridge,25,watch,alright,0,well,2,7
+trial_ridge,26,kite,bye,0,well,22,31
+trial_ridge,27,violin,um,0,well,13,17
+trial_ridge,28,box,a book,0,box,0,13
+trial_ridge,29,bread,thank you,0,well,5,12
+trial_ridge,30,window,i know,0,well,9,14
+trial_ridge,31,mouse,mm hmm,0,well,4,32
+trial_ridge,32,ball,bye,0,well,7,14
+trial_ridge,33,hat,bye,0,well,5,25
+trial_ridge,34,pencil,uh,0,well,31,32
+trial_ridge,35,gun,um,0,well,26,19
+trial_ridge,36,cake,bye,0,bed,10,3
+trial_ridge,37,knife,mm hmm,0,well,19,31
+trial_ridge,38,couch,bye,0,well,23,19
+trial_ridge,39,crown,bye bye,0,well,14,5
+trial_ridge,40,window,bye,0,well,10,23
+trial_ridge,41,fork,huh,0,well,18,30
+trial_ridge,42,hat,okay,0,well,7,19
+trial_ridge,43,well,well,1,well,0,19
+trial_ridge,44,e,no,0,well,-1,20
+trial_ridge,45,bed,bye,0,well,1,24
+trial_ridge,46,hammer,bye,0,well,6,1
+trial_ridge,47,gun,bye,0,well,16,31
+trial_ridge,48,ball,mm,0,well,1,11
+trial_ridge,49,flag,bye,0,well,21,29
+word_template,0,hammer,you,0,well,11,7
+word_template,1,vase,bye,0,well,32,29
+word_template,2,umbrella,you,0,well,24,26
+word_template,3,gun,you,0,well,16,10
+word_template,4,key,you,0,well,2,13
+word_template,5,cow,you,0,well,22,17
+word_template,6,couch,bye,0,well,25,5
+word_template,7,glasses,bye,0,well,28,7
+word_template,8,airplane,you,0,well,26,8
+word_template,9,leg,bye,0,well,22,23
+word_template,10,cow,you,0,well,21,17
+word_template,11,table,bye,0,well,6,14
+word_template,12,airplane,you,0,well,27,29
+word_template,13,fork,you,0,well,31,29
+word_template,14,hammer,uh huh,0,well,5,10
+word_template,15,gun,you,0,well,11,14
+word_template,16,kite,bye,0,well,27,28
+word_template,17,lock,bye,0,well,2,3
+word_template,18,cat,bye,0,well,14,0
+word_template,19,umbrella,you,0,well,26,-1
+word_template,20,knife,bye,0,well,29,1
+word_template,21,house,bye,0,well,5,11
+word_template,22,arrow,you,0,well,21,17
+word_template,23,toe,you,0,well,11,9
+word_template,24,pencil,you,0,well,21,19
+word_template,25,watch,you,0,well,8,11
+word_template,26,kite,you,0,well,30,32
+word_template,27,violin,you,0,well,23,26
+word_template,28,box,you,0,well,10,16
+word_template,29,bread,bye,0,well,10,2
+word_template,30,window,you,0,well,13,23
+word_template,31,mouse,you,0,well,5,29
+word_template,32,ball,bye,0,well,3,25
+word_template,33,hat,you,0,well,7,25
+word_template,34,pencil,you,0,well,21,23
+word_template,35,gun,you,0,well,15,22
+word_template,36,cake,you,0,well,17,6
+word_template,37,knife,you,0,well,27,24
+word_template,38,couch,bye,0,well,30,29
+word_template,39,crown,you,0,well,18,12
+word_template,40,window,you,0,well,13,17
+word_template,41,fork,you,0,well,31,29
+word_template,42,hat,you,0,well,7,3
+word_template,43,well,you,0,well,0,17
+word_template,44,e,bye,0,well,-1,23
+word_template,45,bed,you,0,well,1,27
+word_template,46,hammer,you,0,well,12,5
+word_template,47,gun,you,0,well,14,20
+word_template,48,ball,you,0,well,7,12
+word_template,49,flag,bye,0,well,21,25
+word_exemplar,0,hammer,fork,0,fork,15,17
+word_exemplar,1,vase,vays,0,vase,0,30
+word_exemplar,2,umbrella,drum,0,key,23,20
+word_exemplar,3,gun,gun,1,gun,0,22
+word_exemplar,4,key,cut,0,cat,1,7
+word_exemplar,5,cow,ciao,0,cow,0,10
+word_exemplar,6,couch,house,0,house,9,1
+word_exemplar,7,glasses,glasses,1,glasses,0,12
+word_exemplar,8,airplane,an airplane,1,airplane,0,3
+word_exemplar,9,leg,leg,1,leg,0,29
+word_exemplar,10,cow,box,0,box,10,15
+word_exemplar,11,table,ciao,0,toe,1,9
+word_exemplar,12,airplane,violin,0,violin,7,17
+word_exemplar,13,fork,fork,1,fork,0,21
+word_exemplar,14,hammer,a bed,0,bed,25,21
+word_exemplar,15,gun,part,0,hat,19,20
+word_exemplar,16,kite,cat,0,cat,2,28
+word_exemplar,17,lock,leg,0,leg,2,11
+word_exemplar,18,cat,watch,0,watch,9,1
+word_exemplar,19,umbrella,heart,0,hat,29,-1
+word_exemplar,20,knife,bed,0,bed,23,0
+word_exemplar,21,house,ciao,0,toe,4,19
+word_exemplar,22,arrow,flag,0,flag,22,10
+word_exemplar,23,toe,balloon,0,ball,27,0
+word_exemplar,24,pencil,envelope,0,well,11,16
+word_exemplar,25,watch,a nose,0,mouse,6,24
+word_exemplar,26,kite,a bell,0,well,26,24
+word_exemplar,27,violin,a drum,0,well,31,24
+word_exemplar,28,box,i suck,0,well,4,25
+word_exemplar,29,bread,my mouth,0,mouse,18,15
+word_exemplar,30,window,envelope,0,well,3,12
+word_exemplar,31,mouse,box,0,box,6,13
+word_exemplar,32,ball,a lock,0,lock,11,25
+word_exemplar,33,hat,a duck,0,well,3,30
+word_exemplar,34,pencil,pencil,1,pencil,0,19
+word_exemplar,35,gun,heart,0,hat,13,19
+word_exemplar,36,cake,a cat,0,cat,6,18
+word_exemplar,37,knife,an arrow,0,arrow,10,18
+word_exemplar,38,couch,oh well,0,well,28,31
+word_exemplar,39,crown,cake,0,cake,18,20
+word_exemplar,40,window,drum,0,key,15,3
+word_exemplar,41,fork,she,0,well,24,14
+word_exemplar,42,hat,cake,0,cake,8,29
+word_exemplar,43,well,flag,0,flag,2,5
+word_exemplar,44,e,i don't know,0,arrow,-1,11
+word_exemplar,45,bed,moon,0,well,6,32
+word_exemplar,46,hammer,moon,0,well,20,5
+word_exemplar,47,gun,balloon,0,ball,16,26
+word_exemplar,48,ball,moon,0,well,5,26
+word_exemplar,49,flag,ciao,0,toe,27,21

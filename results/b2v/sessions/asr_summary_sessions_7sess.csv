@@ -1,0 +1,3 @@
+cond,n,median_wer_sentence,median_wer_pair,pooled_wer,median_per_sentence,median_wer_null,frac_sentences_perfect
+neural,970,0.5,0.5333333333333333,0.604277240087418,0.4666666666666667,1.0,0.06597938144329897
+closedloop,970,0.5,0.5,0.6139556665625976,0.46291208791208793,1.0,0.06391752577319587

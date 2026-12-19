@@ -1,0 +1,37 @@
+# datasets, environments, third-party clones, scratch
+# (data and third_party are links to the repository root's data/ and third_party/, which are ignored there)
+/data/
+/envs/
+/work/
+/third_party/
+/tools
+/logs/
+/archive/
+
+# bulky outputs: predictions, synthesized audio, intermediate parts
+/results/**/*.npz
+/results/**/*.npy
+/results/**/*.wav
+/results/**/*.pcm
+/results/**/*.f32
+/results/**/*.log
+/results/podcast/pred/
+/results/podcast/parts/
+/results/b2v/*/parts/
+/results/b2v/*/stages/
+/results/b2v/*/tmp*/
+# ...except the small arrays the summary tables and the report figures are built from
+!/results/dutch/*.npy
+!/results/hb02/data/pred.npz
+!/results/hb02/data/word_level.npz
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store

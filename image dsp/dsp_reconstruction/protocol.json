@@ -1,0 +1,35 @@
+{
+  "subject": "subj01",
+  "size": 32,
+  "target": "Pillow grayscale L then whole-frame Lanczos resize, [0,1], orthonormal 2-D DCT-II",
+  "cutoffs": [
+    4,
+    8,
+    16
+  ],
+  "groups": [
+    "early",
+    "higher_matched_seed42",
+    "higher_matched_seed43",
+    "higher_matched_seed44",
+    "higher"
+  ],
+  "preprocess": "Refit training-only scaling and randomized PCA with 256 components and seed 42 for each ROI.",
+  "alphas": [
+    1,
+    100,
+    1000,
+    10000,
+    100000,
+    1000000
+  ],
+  "selection": "Per group minimize validation MSE over retained 16x16 coefficients, ties to larger alpha; no refit.",
+  "primary": "Early versus mean performance across three matched Higher subsets on the same images. Full Higher is secondary.",
+  "bands": "DC, square 4 excluding DC, square 8 excluding square 4, square 16 excluding square 8",
+  "metrics": "Raw unclipped pixel MSE against full target, band SSE improvement against per-coordinate training mean, oracle truncation, full mean image baseline",
+  "uncertainty": "2000 paired stimulus bootstrap draws, pointwise percentile 95% intervals. Average seed errors within image, never average reconstructions for primary scores.",
+  "shuffle": "999 random query/target permutations at cutoff 8, lower MSE, common permutations for groups. Matched Higher uses mean errors. Descriptive unadjusted p.",
+  "examples": "First six test samples sorted by NSD ID. Cutoff 8. Matched Higher seed 42 for display.",
+  "seed": 20261208,
+  "prior_use": "Same test images were used by the earlier retrieval project."
+}

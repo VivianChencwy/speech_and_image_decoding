@@ -1,0 +1,51 @@
+cond,trial,word,hyp,open_correct,closed_pick,closed_rank,control_rank
+t15,0,hammer,um,0,well,1,6
+t15,1,vase,yeah,0,well,32,28
+t15,2,umbrella,bye,0,well,1,14
+t15,3,gun,bye,0,well,4,19
+t15,4,key,thank you,0,well,2,26
+t15,5,cow,bye,0,well,25,6
+t15,6,couch,um,0,well,31,2
+t15,7,glasses,love it,0,well,19,3
+t15,8,airplane,i will,0,well,16,8
+t15,9,leg,hey,0,well,5,27
+t15,10,cow,bye bye,0,well,26,32
+t15,11,table,bye,0,well,1,19
+t15,12,airplane,i love you,0,well,30,20
+t15,13,fork,what,0,well,16,27
+t15,14,hammer,well,0,well,3,5
+t15,15,gun,done,0,well,2,6
+t15,16,kite,bye,0,well,19,32
+t15,17,lock,bye,0,bed,4,6
+t15,18,cat,that,0,bed,4,1
+t15,19,umbrella,hello,0,well,8,-1
+t15,20,knife,no,0,well,12,1
+t15,21,house,i love you,0,well,1,21
+t15,22,arrow,bravo,0,well,1,26
+t15,23,toe,i'm stuck,0,well,11,16
+t15,24,pencil,i'm not,0,mouse,28,18
+t15,25,watch,love,0,well,7,18
+t15,26,kite,bye,0,well,15,30
+t15,27,violin,bye,0,well,8,20
+t15,28,box,and love,0,well,10,18
+t15,29,bread,bye,0,well,12,2
+t15,30,window,yeah,0,well,8,27
+t15,31,mouse,well,0,well,7,17
+t15,32,ball,i don't know,0,well,6,24
+t15,33,hat,yeah,0,well,9,28
+t15,34,pencil,i love you,0,well,28,31
+t15,35,gun,i don't know,0,well,26,25
+t15,36,cake,bye,0,well,11,5
+t15,37,knife,okay,0,well,19,31
+t15,38,couch,uh uh,0,well,30,22
+t15,39,crown,what,0,well,10,9
+t15,40,window,bye,0,well,9,23
+t15,41,fork,love,0,well,23,25
+t15,42,hat,bye,0,hat,0,19
+t15,43,well,bye,0,well,0,21
+t15,44,e,of the,0,well,-1,9
+t15,45,bed,vote,0,well,20,32
+t15,46,hammer,i love you,0,well,3,1
+t15,47,gun,hello,0,well,31,3
+t15,48,ball,bye,0,well,1,5
+t15,49,flag,love,0,well,7,29
